@@ -1,0 +1,11 @@
+# ================================================================================
+# LIST OF CONFIRMED UNREACHABLE / COMMERCIAL PAYWALLED PAPERS (7 PAPERS)
+# Format: {KaggleCamelCaseFilename} | {Original Title}
+# ================================================================================
+ContrastiveLearningOfHeartAndLungSoundsForLabelEfficientDiagnosis.pdf | Contrastive learning of heart and lung sounds for label-efficient diagnosis
+OfferingVerifiedCredentialsInMassiveOpenOnlineCoursesMoocsAndTechnologyToAdvanceLearningAndLearn.pdf | Offering Verified Credentials in Massive Open Online Courses: MOOCs and technology to advance learning and learning research (Ubiquity symposium)
+ProceedingsOfTheTwentyFifthConferenceOnUncertaintyInArtificialIntelligence2009.pdf | Proceedings of the Twenty-Fifth Conference on Uncertainty in Artificial Intelligence (2009)
+GuestEditorialSpecialIssueOnRobotLearningPartA.pdf | Guest editorial: Special issue on robot learning, Part A
+GuestEditorialSpecialIssueOnRobotLearningPartB.pdf | Guest editorial: Special issue on robot learning, Part B
+ADynamicBayesianNetworkModelForAutonomous3DReconstructionFromASingleIndoorImage.pdf | A Dynamic Bayesian Network Model for Autonomous 3D Reconstruction from a Single Indoor Image
+ConvergenceRatesOfTheVotingGibbsClassifierWithApplicationToBayesianFeatureSelection.pdf | Convergence rates of the Voting Gibbs classifier, with application to Bayesian feature selection

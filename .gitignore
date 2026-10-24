@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Large archive files
+data.zip
+*.zip
+*.tar.gz
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Ignore everything inside data directory
+data/*
+
+# Whitelist all .txt files inside data (e.g. registries and ledgers)
+!data/*.txt
+!data/**/*.txt
+
+# OS & IDE artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

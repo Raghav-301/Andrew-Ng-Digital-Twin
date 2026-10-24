@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch>=2.4.0
+torchvision
+torchaudio
+docling>=2.0.0
+qdrant-client>=1.10.0
+sentence-transformers>=3.0.0
+transformers==4.49.0
+accelerate>=0.26.0
+qwen-vl-utils>=0.0.8
+pillow>=10.2.0
+pypdf>=4.0.0
+fonttools>=4.40.0
