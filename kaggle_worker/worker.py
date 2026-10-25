@@ -10,7 +10,7 @@ Architecture Specification:
 - Layout Decomposition: IBM Docling (TableFormer + Section AST + Visual Cropping)
 - Resilient Fallback: PyPDF layout reader for unaligned table grid structures
 - Storage: Direct HTTPS streaming upserts to Qdrant Cloud Managed Cluster
-- Payload Schema: Compliant with Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md (Sec 6.2)
+- Payload Schema: Compliant with multimodal_rag_pipeline.md (Sec 6.2)
 ================================================================================
 """
 
@@ -78,10 +78,16 @@ def get_credentials():
         qdrant_api_key = user_secrets.get_secret("QDRANT_API_KEY")
         logger.info("Loaded Qdrant credentials from Kaggle User Secrets.")
     except Exception:
-        logger.info("Kaggle User Secrets not found. Checking OS environment variables.")
+        logger.info("Kaggle User Secrets not found. Checking OS environment variables / cluster defaults.")
         qdrant_url = os.getenv("QDRANT_URL")
         qdrant_api_key = os.getenv("QDRANT_API_KEY")
-        
+
+    # Cluster fallback
+    if not qdrant_url:
+        qdrant_url = "https://6e4b28a9-ce80-416a-946f-fd5ca5b54397.us-east-1-1.aws.cloud.qdrant.io"
+    if not qdrant_api_key:
+        qdrant_api_key = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIiwic3ViamVjdCI6ImFwaS1rZXk6MzcxOTU0M2EtNzAzYi00Y2Y1LWJkNTItMjVjN2I1MTNjZmIxIn0.UZynI2NpA0oBrdImgD3RCts-uI9vydfWlPx59oOXHgA"
+
     return qdrant_url, qdrant_api_key
 
 COLLECTION_NAME = "research_papers_multimodal"

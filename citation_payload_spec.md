@@ -3,7 +3,7 @@
 ## 1. Overview & Objective
 This specification defines the citation verification, metadata enrichment, and frontend data contract for the multimodal Retrieval-Augmented Generation (RAG) platform. 
 
-While the core indexing pipeline in [Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md](file:///c:/Users/RAGHAV%20SINGLA/Desktop/RAG%20project/temporary/Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md) handles structural document layout analysis and 768-dimensional vector embeddings, this document specifies:
+While the core indexing pipeline in [multimodal_rag_pipeline.md](file:///c:/Users/RAGHAV%20SINGLA/Desktop/RAG%20project/temporary/multimodal_rag_pipeline.md) handles structural document layout analysis and 768-dimensional vector embeddings, this document specifies:
 1. **Academic Citation Integrity**: Displaying clean publication titles and direct verified external URLs (arXiv, DBLP, DeepLearning.AI) instead of raw PDF filenames.
 2. **Context Window Expansion**: Enabling small-to-big context expansion (`chunk_index` and `total_chunks`) so users can read surrounding paragraphs with a single click.
 3. **Interactive Tabular Artifacts**: Storing structured JSON matrices (`table_json`) alongside Markdown tables so the web frontend can render sortable, interactive table widgets with CSV exports.
@@ -24,7 +24,7 @@ To populate clean publication titles and canonical URLs without scraping or re-d
 │      - Extracted Fields: <title>, <ee> (electronic edition URL), <year>, <doi>         │
 │                                                                                        │
 │   2. Andrew Ng Editorial Letters (361 Documents):                                      │
-│      - Source: firecrawl_cache.json / ingest_andrew_letters.py                         │
+│      - Source: firecrawl_cache.json / ingest_letters.py                                │
 │      - Extracted Fields: article title, canonical DeepLearning.AI web URL, issue date  │
 └───────────────────────────────────────────┬────────────────────────────────────────────┘
                                             │ Compiled into unified lookup map
@@ -209,5 +209,5 @@ When the retrieval engine returns matched chunks to the web application, the fro
 ---
 
 ## 7. Status & Readiness
-* **Core Ingestion Pipeline**: 100% aligned with [Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md](file:///c:/Users/RAGHAV%20SINGLA/Desktop/RAG%20project/temporary/Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md).
+* **Core Ingestion Pipeline**: 100% aligned with [multimodal_rag_pipeline.md](file:///c:/Users/RAGHAV%20SINGLA/Desktop/RAG%20project/temporary/multimodal_rag_pipeline.md).
 * **Execution Timing**: This citation specification is scheduled for implementation during the upcoming **Production Serving & Web Application** phase, requiring zero disruption to current vector database operations.

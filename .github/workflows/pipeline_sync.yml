@@ -1,0 +1,50 @@
+name: Scheduled Corpus Ingestion & Kaggle GPU Indexing
+
+on:
+  schedule:
+    # Runs weekly on Saturday at 12:01 AM IST (Friday 18:31 UTC)
+    - cron: '31 18 * * 5'
+  workflow_dispatch: # Allows manual run button in GitHub Actions tab anytime
+
+jobs:
+  sync-and-index:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Needed to persist updated registries back to repo
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Orchestrator Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 playwright pypdf python-dotenv kaggle qdrant-client
+          playwright install chromium --with-deps
+
+      - name: Configure Kaggle API Token
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          mkdir -p ~/.kaggle
+          echo "${KAGGLE_API_TOKEN}" > ~/.kaggle/access_token
+          chmod 600 ~/.kaggle/access_token
+
+      - name: Run End-to-End Multimodal RAG Automation
+        env:
+          QDRANT_URL: ${{ secrets.QDRANT_URL }}
+          QDRANT_API_KEY: ${{ secrets.QDRANT_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+        run: |
+          python automate_pipeline.py
+
+      - name: Commit and Push Updated Registries
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Auto-sync updated document registries [skip ci]"
+          file_pattern: "data/downloaded_files_registry.txt data/vectorized_files_registry.txt data/dataset-metadata.json"
