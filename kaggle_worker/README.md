@@ -36,8 +36,8 @@ From your local terminal or GitHub Actions runner:
 kaggle kernels push -p ./kaggle_worker
 
 # Check the execution status
-kaggle kernels status your_username/docling-multimodal-rag-indexer
+kaggle kernels status raghavsingla301/docling-multimodal-rag-indexer
 
 # View the execution output logs
-kaggle kernels output your_username/docling-multimodal-rag-indexer
+kaggle kernels output raghavsingla301/docling-multimodal-rag-indexer
 ```
