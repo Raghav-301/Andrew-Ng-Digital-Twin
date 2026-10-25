@@ -22,7 +22,7 @@ The system implements a **clean 3-ledger cloud architecture**:
 * **Downstream Handoff Boundary**:
   > [!NOTE]
   > Once a research paper PDF is acquired, verified with `%PDF` magic bytes, saved into `data/`, and registered in `data/downloaded_files_registry.txt`, the acquisition pipeline's responsibility finishes. All subsequent steps—including transmitting the PDF to remote Kaggle GPU workers, structural parsing with IBM Docling, Qwen2-VL visual figure extraction, BGE embedding generation, and vector database indexing—are strictly covered in:
-  > **Docling Multimodal RAG & On-Demand Kaggle GPU Pipeline Specification (`Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md`)**.
+  > **Docling Multimodal RAG & On-Demand Kaggle GPU Pipeline Specification (`multimodal_rag_pipeline.md`)**.
 
 ---
 
@@ -131,7 +131,7 @@ flowchart TD
     
     SAVE --> REG_UPDATE["Append to data/downloaded_files_registry.txt"]
     
-    REG_UPDATE --> HANDOFF["Handoff to Remote Kaggle Engine:\nPDF is queued for Docling layout parsing,\nQwen2-VL figure extraction, and vectorization\n(Covered in Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md)"]
+    REG_UPDATE --> HANDOFF["Handoff to Remote Kaggle Engine:\nPDF is queued for Docling layout parsing,\nQwen2-VL figure extraction, and vectorization\n(Covered in multimodal_rag_pipeline.md)"]
     
     SKIP1 --> NEXT_PUB{"More publications?"}
     SKIP2 --> NEXT_PUB
@@ -250,7 +250,7 @@ Once physical saving and registry updates are complete, the academic paper inges
 * Its entry in `data/downloaded_files_registry.txt` certifies that acquisition was successful.
 * The document is now ready to be picked up by the **Remote Kaggle GPU Ingestion Pipeline**, where it is parsed with IBM Docling, embedded with BGE-base-en-v1.5, and indexed in the vector database.
 * Full specifications for this downstream stage are documented in:
-  **Docling Multimodal RAG & On-Demand Kaggle GPU Pipeline Specification (`Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md`)**.
+  **Docling Multimodal RAG & On-Demand Kaggle GPU Pipeline Specification (`multimodal_rag_pipeline.md`)**.
 
 ---
 
@@ -268,7 +268,7 @@ flowchart LR
     end
     
     ARCHITECTURE --> OUT["Clean Centralized Repository\n(data/ - 624 Total Unique PDFs)"]
-    OUT --> HANDOFF["Handoff to Stage 2\nDocling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md"]
+    OUT --> HANDOFF["Handoff to Stage 2\nmultimodal_rag_pipeline.md"]
 ```
 
 1. **Exact 1-to-1 Title Mapping**:
@@ -279,7 +279,7 @@ flowchart LR
    - Subsequent pipeline runs skip them in microseconds, protecting your ₹0 free search quota.
 3. **Clean Downstream Boundary**:
    - `run_pipeline.py` is solely responsible for acquiring the PDF and recording it in `data/downloaded_files_registry.txt`.
-   - All layout parsing, figure extraction, and vectorization logic is strictly decoupled and defined in `Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md`.
+   - All layout parsing, figure extraction, and vectorization logic is strictly decoupled and defined in `multimodal_rag_pipeline.md`.
 
 ---
 

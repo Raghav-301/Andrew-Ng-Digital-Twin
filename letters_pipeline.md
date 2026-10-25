@@ -16,7 +16,7 @@ This specification defines the architecture, data contracts, and operational wor
 * **Downstream Handoff Boundary**:
   > [!NOTE]
   > Once a new letter is compiled into its PDF form and recorded in `data/downloaded_files_registry.txt`, it is staged for vectorization. All subsequent steps—including transmitting the PDF to remote Kaggle GPU workers, structural parsing with IBM Docling, Qwen2-VL visual essence extraction, BGE embedding generation, and Qdrant Cloud upsertion—are strictly covered in:
-  > **Docling Multimodal RAG & On-Demand Kaggle GPU Pipeline Specification (`Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md`)**.
+  > **Docling Multimodal RAG & On-Demand Kaggle GPU Pipeline Specification (`multimodal_rag_pipeline.md`)**.
 
 ---
 
@@ -87,7 +87,7 @@ flowchart TD
     
     SAVE_DISK --> REG_UPDATE["Atomic Registry Append:\ndata/downloaded_files_registry.txt"]
     
-    REG_UPDATE --> HANDOFF["Handoff to Remote Kaggle Engine:\nPDF is queued for Docling layout parsing,\nQwen2-VL figure extraction, and BGE vectorization\n(Covered in Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md)"]
+    REG_UPDATE --> HANDOFF["Handoff to Remote Kaggle Engine:\nPDF is queued for Docling layout parsing,\nQwen2-VL figure extraction, and BGE vectorization\n(Covered in multimodal_rag_pipeline.md)"]
     
     LEAVE --> EARLY_EXIT{"Incremental Mode Check:\nAre all letters on current page already registered?"}
     EARLY_EXIT -- Yes --> STOP["Early Termination:\nCorpus is 100% Up-to-Date (~2s runtime)"]
@@ -167,7 +167,7 @@ Once physical saving and registry updates are complete, the letter ingestion pip
 * Its entry in `data/downloaded_files_registry.txt` certifies that acquisition was successful.
 * The document is now ready to be picked up by the **Remote Kaggle GPU Ingestion Pipeline**, where it is parsed with IBM Docling, embedded with BGE-base-en-v1.5, and stored in Qdrant Cloud.
 * Full specifications for this downstream stage are documented in:
-  **Docling Multimodal RAG & On-Demand Kaggle GPU Pipeline Specification (`Docling_Multimodal_RAG_and_Kaggle_GPU_Pipeline_Specification.md`)**.
+  **Docling Multimodal RAG & On-Demand Kaggle GPU Pipeline Specification (`multimodal_rag_pipeline.md`)**.
 
 ---
 
@@ -175,6 +175,6 @@ Once physical saving and registry updates are complete, the letter ingestion pip
 
 | Command | Operational Purpose |
 | :--- | :--- |
-| `python ingest_andrew_letters.py --incremental` | **Production Deployed Mode**: Checks latest letters against `downloaded_files_registry.txt`; stops immediately once known letters are reached (~2–5s runtime). |
-| `python ingest_andrew_letters.py` | Full catalog traversal across all historical pagination pages to verify and synchronize all available letters. |
-| `python ingest_andrew_letters.py 5` | Test execution capped to a specific number of new documents. |
+| `python ingest_letters.py --incremental` | **Production Deployed Mode**: Checks latest letters against `downloaded_files_registry.txt`; stops immediately once known letters are reached (~2–5s runtime). |
+| `python ingest_letters.py` | Full catalog traversal across all historical pagination pages to verify and synchronize all available letters. |
+| `python ingest_letters.py 5` | Test execution capped to a specific number of new documents. |

@@ -12,8 +12,8 @@ This folder contains the configuration and script for running remote GPU indexin
 Change `YOUR_KAGGLE_USERNAME` to your actual Kaggle username:
 ```json
 {
-  "id": "your_username/docling-multimodal-rag-indexer",
-  "title": "Docling Multimodal RAG Indexer",
+  "id": "raghavsingla301/multimodal-rag-indexer",
+  "title": "Multimodal RAG Indexer",
   "code_file": "worker.py",
   "language": "python",
   "kernel_type": "script",
@@ -29,15 +29,25 @@ Inside the Kaggle Notebook UI under **Add-ons -> Secrets**, define:
 - `QDRANT_URL`: `https://6e4b28a9-ce80-416a-946f-fd5ca5b54397.us-east-1-1.aws.cloud.qdrant.io`
 - `QDRANT_API_KEY`: *(Your Qdrant Cloud API Key)*
 
-### 3. Push and Execute via Kaggle CLI
-From your local terminal or GitHub Actions runner:
+### 3. Automated One-Command Pipeline
+Run the unified automation script from the repository root:
 ```bash
-# Push the script to Kaggle (triggers execution)
+python automate_pipeline.py
+```
+This single command automatically:
+1. Downloads any pending research papers (`run_pipeline.py`) & editorial letters (`ingest_letters.py`).
+2. Syncs/versions the dataset on Kaggle (`raghavsingla301/andrew-ng-corpus`).
+3. Triggers the Kaggle Dual-GPU worker (`kaggle_worker/worker.py`).
+4. Streams execution logs until Qdrant Cloud vector indexing completes.
+
+### 4. Manual Push & Diagnostics via Kaggle CLI
+```bash
+# Push the script to Kaggle directly
 kaggle kernels push -p ./kaggle_worker
 
 # Check the execution status
-kaggle kernels status raghavsingla301/docling-multimodal-rag-indexer
+kaggle kernels status raghavsingla301/multimodal-rag-indexer
 
 # View the execution output logs
-kaggle kernels output raghavsingla301/docling-multimodal-rag-indexer
+kaggle kernels output raghavsingla301/multimodal-rag-indexer
 ```

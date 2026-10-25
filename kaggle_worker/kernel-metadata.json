@@ -1,6 +1,6 @@
 {
-  "id": "raghavsingla301/docling-multimodal-rag-indexer",
-  "title": "Docling Multimodal RAG Indexer",
+  "id": "raghavsingla301/multimodal-rag-indexer",
+  "title": "Multimodal RAG Indexer",
   "code_file": "worker.py",
   "language": "python",
   "kernel_type": "script",
@@ -8,7 +8,9 @@
   "enable_gpu": "true",
   "enable_tpu": "false",
   "enable_internet": "true",
-  "dataset_sources": [],
+  "dataset_sources": [
+    "raghavsingla301/andrew-ng-corpus"
+  ],
   "competition_sources": [],
   "kernel_sources": [],
   "model_sources": []
