@@ -6,8 +6,8 @@ This specification defines the multimodal indexing and retrieval architecture fo
 > [!NOTE]
 > **Upstream Document Acquisition**:
 > Initial acquisition, dual-ledger filtering against `data/downloaded_files_registry.txt` and `unreachable_papers.txt`, and PDF downloads are fully specified in their respective upstream designs:
-> - **Research Papers**: [dblp_paper_pipeline.md](file:///c:/Users/RAGHAV%20SINGLA/Desktop/RAG%20project/temporary/dblp_paper_pipeline.md)
-> - **Andrew Ng Letters**: [letters_pipeline.md](file:///c:/Users/RAGHAV%20SINGLA/Desktop/RAG%20project/temporary/letters_pipeline.md)
+> - **Research Papers**: [DBLP_Paper_Ingestion_Pipeline_Design.md]
+> - **Andrew Ng Letters**: [Andrew_Ng_Letters_Ingestion_Pipeline_Specification.md]
 
 Once documents are available in the repository, this pipeline operates on a decoupled, zero-compute ledger-and-log workflow:
 1. **Vectorization Pre-Check**: The orchestrator checks `data/vectorized_files_registry.txt`. If a document is already vectorized in Qdrant Cloud $\to$ skip immediately (0 GPU quota waste).
@@ -382,7 +382,7 @@ Each point in the collection contains a rich metadata payload enabling hybrid se
 
 > [!NOTE]
 > **Citation & Production UI Data Contract**:
-> Detailed specifications for citation link mappings (`source_url`), human-readable titles (`title`), interactive table schemas (`table_json`), context window expansion queries (`chunk_index`), and the zero-compute in-place Qdrant Cloud payload backfill script are documented in [citation_payload_spec.md](file:///c:/Users/RAGHAV%20SINGLA/Desktop/RAG%20project/temporary/citation_payload_spec.md).
+> Detailed specifications for citation link mappings (`source_url`), human-readable titles (`title`), interactive table schemas (`table_json`), context window expansion queries (`chunk_index`), hybrid retrieval, and Gemini serving are documented in [retrieval_and_serving_spec.md].
 
 ---
 
