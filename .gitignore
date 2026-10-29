@@ -3,6 +3,15 @@
 .env.*
 !.env.example
 
+# Node / Next.js dependencies and build output (never commit to git)
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+
+# Voice Assets (Part 2)
+frontend/public/voices/
+
 # Large archive files
 data.zip
 *.zip
