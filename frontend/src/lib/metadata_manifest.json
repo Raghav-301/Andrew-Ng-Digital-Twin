@@ -1,0 +1,1610 @@
+{
+  "spatiotemporalpyramidflowmatchingforclimateemulation": {
+    "title": "Spatiotemporal Pyramid Flow Matching for Climate Emulation",
+    "url": "https://doi.org/10.48550/arXiv.2512.02268",
+    "year": 2025,
+    "doc_type": "paper"
+  },
+  "prefixslidingforefficienttesttimescaling": {
+    "title": "Prefix Sliding for efficient test-time scaling",
+    "url": "https://doi.org/10.48550/arXiv.2608.26070",
+    "year": 2026,
+    "doc_type": "paper"
+  },
+  "evaluatingandimprovingtheeffectivenessofsyntheticchestxraysformedicalimageanalysis": {
+    "title": "Evaluating and Improving the Effectiveness of Synthetic Chest X-Rays for Medical Image Analysis",
+    "url": "https://doi.org/10.48550/arXiv.2411.18602",
+    "year": 2024,
+    "doc_type": "paper"
+  },
+  "starc9alargescaledatasetformulticlasstissueclassificationforcrchistopathology": {
+    "title": "STARC-9: A Large-scale Dataset for Multi-Class Tissue Classification for CRC Histopathology",
+    "url": "https://doi.org/10.48550/arXiv.2511.00383",
+    "year": 2025,
+    "doc_type": "paper"
+  },
+  "medagentbenchdatasetforbenchmarkingllmsasagentsinmedicalapplications": {
+    "title": "MedAgentBench: Dataset for Benchmarking LLMs as Agents in Medical Applications",
+    "url": "https://doi.org/10.48550/arXiv.2501.14654",
+    "year": 2025,
+    "doc_type": "paper"
+  },
+  "uqassessinglanguagemodelsonunsolvedquestions": {
+    "title": "UQ: Assessing Language Models on Unsolved Questions",
+    "url": "https://doi.org/10.48550/arXiv.2508.17580",
+    "year": 2025,
+    "doc_type": "paper"
+  },
+  "asystemforautomatedvehicledamagelocalizationandseverityestimationusingdeeplearning": {
+    "title": "A System for Automated Vehicle Damage Localization and Severity Estimation Using Deep Learning",
+    "url": "https://doi.org/10.1109/TITS.2023.3334616",
+    "year": 2024,
+    "doc_type": "paper"
+  },
+  "autogeneratingweaklabelsforrealsyntheticdatatoimprovelabelscarcemedicalimagesegmentation": {
+    "title": "Auto-Generating Weak Labels for Real & Synthetic Data to Improve Label-Scarce Medical Image Segmentation",
+    "url": "https://doi.org/10.48550/arXiv.2404.17033",
+    "year": 2024,
+    "doc_type": "paper"
+  },
+  "cloudtracksadatasetforlocalizingshiptracksinsatelliteimagesofclouds": {
+    "title": "CloudTracks: A Dataset for Localizing Ship Tracks in Satellite Images of Clouds",
+    "url": "https://doi.org/10.48550/arXiv.2401.14486",
+    "year": 2024,
+    "doc_type": "paper"
+  },
+  "unlockingrobustsegmentationacrossallagegroupsviacontinuallearning": {
+    "title": "Unlocking Robust Segmentation Across All Age Groups via Continual Learning",
+    "url": "https://doi.org/10.48550/arXiv.2404.13185",
+    "year": 2024,
+    "doc_type": "paper"
+  },
+  "manyshotincontextlearninginmultimodalfoundationmodels": {
+    "title": "Many-Shot In-Context Learning in Multimodal Foundation Models",
+    "url": "https://doi.org/10.48550/arXiv.2405.09798",
+    "year": 2024,
+    "doc_type": "paper"
+  },
+  "tacklingclimatechangewithmachinelearning": {
+    "title": "Tackling Climate Change with Machine Learning",
+    "url": "https://doi.org/10.48550/arXiv.1906.05433",
+    "year": 2019,
+    "doc_type": "paper"
+  },
+  "evaluatingprogressinautomaticchestxrayradiologyreportgeneration": {
+    "title": "Evaluating progress in automatic chest X-ray radiology report generation",
+    "url": "https://doi.org/10.1016/j.patter.2023.100802",
+    "year": 2023,
+    "doc_type": "paper"
+  },
+  "lymphomlaninterpretableartificialintelligencebasedmethodidentifiesmorphologicfeaturesthatcorrelatewithlymphomasubtype": {
+    "title": "LymphoML: An interpretable artificial intelligence-based method identifies morphologic features that correlate with lymphoma subtype",
+    "url": "https://doi.org/10.48550/arXiv.2311.09574",
+    "year": 2023,
+    "doc_type": "paper"
+  },
+  "dataperfbenchmarksfordatacentricaidevelopment": {
+    "title": "DataPerf: Benchmarks for Data-Centric AI Development",
+    "url": "https://doi.org/10.48550/arXiv.2207.10062",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "detectingneighborhoodgentrificationatscaleviastreetlevelvisualdata": {
+    "title": "Detecting Neighborhood Gentrification at Scale via Street-level Visual Data",
+    "url": "https://doi.org/10.1109/BigData55660.2022.10020341",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "howtotrainyourchexdragontrainingchestxraymodelsfortransfertonoveltasksandhealthcaresystems": {
+    "title": "How to Train Your CheXDragon: Training Chest X-Ray Models for Transfer to Novel Tasks and Healthcare Systems",
+    "url": "https://doi.org/10.48550/arXiv.2305.08017",
+    "year": 2023,
+    "doc_type": "paper"
+  },
+  "weaklysemisupervisedobjectdetectioninremotelysensedimagery": {
+    "title": "Weakly-semi-supervised object detection in remotely sensed imagery",
+    "url": "https://doi.org/10.48550/arXiv.2311.17449",
+    "year": 2023,
+    "doc_type": "paper"
+  },
+  "usataunifiedselfsupervisedencoderformultisensorsatelliteimagery": {
+    "title": "USat: A Unified Self-Supervised Encoder for Multi-Sensor Satellite Imagery",
+    "url": "https://doi.org/10.48550/arXiv.2312.02199",
+    "year": 2023,
+    "doc_type": "paper"
+  },
+  "anempiricalstudyofautomatedmislabeldetectioninrealworldvisiondatasets": {
+    "title": "An Empirical Study of Automated Mislabel Detection in Real World Vision Datasets",
+    "url": "https://doi.org/10.48550/arXiv.2312.02200",
+    "year": 2023,
+    "doc_type": "paper"
+  },
+  "transferlearningenablespredictionofmyocardialinjuryfromcontinuoussingleleadelectrocardiography": {
+    "title": "Transfer learning enables prediction of myocardial injury from continuous single-lead electrocardiography",
+    "url": "https://doi.org/10.1093/jamia/ocac135",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "benchmarkingsaliencymethodsforchestxrayinterpretation": {
+    "title": "Benchmarking saliency methods for chest X-ray interpretation",
+    "url": "https://doi.org/10.1038/s42256-022-00536-x",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "contrastivelearningofheartandlungsoundsforlabelefficientdiagnosis": {
+    "title": "Contrastive learning of heart and lung sounds for label-efficient diagnosis",
+    "url": "https://doi.org/10.1016/j.patter.2021.100400",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "metermlamultisensorearthobservationbenchmarkforautomatedmethanesourcemapping": {
+    "title": "METER-ML: A Multi-sensor Earth Observation Benchmark for Automated Methane Source Mapping",
+    "url": "https://doi.org/10.48550/arXiv.2207.11166",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "medselectselectivelabelingformedicalimageclassificationusingmetalearning": {
+    "title": "MedSelect: Selective Labeling for Medical Image Classification Using Meta-Learning",
+    "url": "https://proceedings.mlr.press/v172/vrabac22a.html",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "deeplearningbasedsparsewholeslideimageanalysisforthediagnosisofgastricintestinalmetaplasia": {
+    "title": "Deep Learning-Based Sparse Whole-Slide Image Analysis for the Diagnosis of Gastric Intestinal Metaplasia",
+    "url": "https://doi.org/10.48550/arXiv.2201.01449",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "improvingdebrisflowevacuationalertsintaiwanusingmachinelearning": {
+    "title": "Improving debris flow evacuation alerts in Taiwan using machine learning",
+    "url": "https://doi.org/10.48550/arXiv.2208.13027",
+    "year": 2022,
+    "doc_type": "paper"
+  },
+  "improvinghospitalreadmissionpredictionusingindividualizedutilityanalysis": {
+    "title": "Improving hospital readmission prediction using individualized utility analysis",
+    "url": "https://doi.org/10.1016/j.jbi.2021.103826",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "dataaugmentationwithmobiustransformations": {
+    "title": "Data augmentation with Mobius transformations",
+    "url": "https://doi.org/10.1088/2632-2153/abd615",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "automatedcoronarycalciumscoringusingdeeplearningwithmulticenterexternalvalidation": {
+    "title": "Automated coronary calcium scoring using deep learning with multicenter external validation",
+    "url": "https://doi.org/10.1038/s41746-021-00460-1",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "visualchexbertaddressingthediscrepancybetweenradiologyreportlabelsandimagelabels": {
+    "title": "VisualCheXbert: Addressing the Discrepancy Between Radiology Report Labels and Image Labels",
+    "url": "https://doi.org/10.48550/arXiv.2102.11467",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "chextransferperformanceandparameterefficiencyofimagenetmodelsforchestxrayinterpretation": {
+    "title": "CheXtransfer: Performance and Parameter Efficiency of ImageNet Models for Chest X-Ray Interpretation",
+    "url": "https://doi.org/10.48550/arXiv.2101.06871",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "chexternalgeneralizationofdeeplearningmodelsforchestxrayinterpretationtophotosofchestxraysandexternalclinicalsettings": {
+    "title": "CheXternal: Generalization of Deep Learning Models for Chest X-ray Interpretation to Photos of Chest X-rays and External Clinical Settings",
+    "url": "https://doi.org/10.48550/arXiv.2102.08660",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "evaluatingthedisentanglementofdeepgenerativemodelsthroughmanifoldtopology": {
+    "title": "Evaluating the Disentanglement of Deep Generative Models through Manifold Topology",
+    "url": "https://doi.org/10.48550/arXiv.2006.03680",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "gloflowwholeslideimagestitchingfromvideousingopticalflowandglobalimagealignment": {
+    "title": "GloFlow: Whole Slide Image Stitching from Video Using Optical Flow and Global Image Alignment",
+    "url": "https://doi.org/10.1007/978-3-030-87237-3_50",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "chexsegcombiningexpertannotationswithdnngeneratedsaliencymapsforxraysegmentation": {
+    "title": "CheXseg: Combining Expert Annotations with DNN-generated Saliency Maps for X-ray Segmentation",
+    "url": "https://doi.org/10.48550/arXiv.2102.10484",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "unseendiseasedetectionfordeeplearninginterpretationofchestxrays": {
+    "title": "Unseen Disease Detection for Deep Learning Interpretation of Chest X-rays",
+    "url": "https://proceedings.mlr.press/v143/shi21a.html",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "mocopretrainingimprovesrepresentationandtransferabilityofchestxraymodels": {
+    "title": "MoCo Pretraining Improves Representation and Transferability of Chest X-ray Models",
+    "url": "https://doi.org/10.48550/arXiv.2010.05352",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "3kgcontrastivelearningof12leadelectrocardiogramsusingphysiologicallyinspiredaugmentations": {
+    "title": "3KG: Contrastive Learning of 12-Lead Electrocardiograms using Physiologically-Inspired Augmentations",
+    "url": "https://doi.org/10.48550/arXiv.2106.04452",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "retrievalbasedchestxrayreportgenerationusingapretrainedcontrastivelanguageimagemodel": {
+    "title": "Retrieval-Based Chest X-Ray Report Generation Using a Pre-trained Contrastive Language-Image Model",
+    "url": "https://proceedings.mlr.press/v158/endo21a.html",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "chexbreakmisclassificationidentificationfordeeplearningmodelsinterpretingchestxrays": {
+    "title": "CheXbreak: Misclassification Identification for Deep Learning Models Interpreting Chest X-rays",
+    "url": "https://doi.org/10.48550/arXiv.2103.09957",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "medaugcontrastivelearningleveragingpatientmetadataimprovesrepresentationsforchestxrayinterpretation": {
+    "title": "MedAug: Contrastive learning leveraging patient metadata improves representations for chest X-ray interpretation",
+    "url": "https://doi.org/10.48550/arXiv.2102.10663",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "radgraphextractingclinicalentitiesandrelationsfromradiologyreports": {
+    "title": "RadGraph: Extracting Clinical Entities and Relations from Radiology Reports",
+    "url": "https://doi.org/10.48550/arXiv.2106.14463",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "qpainaquestionansweringdatasettomeasuresocialbiasinpainmanagement": {
+    "title": "Q-Pain: A Question Answering Dataset to Measure Social Bias in Pain Management",
+    "url": "https://doi.org/10.48550/arXiv.2108.01764",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "chexseenunseendiseasedetectionfordeeplearninginterpretationofchestxrays": {
+    "title": "CheXseen: Unseen Disease Detection for Deep Learning Interpretation of Chest X-rays",
+    "url": "https://doi.org/10.48550/arXiv.2103.04590",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "medselectselectivelabelingformedicalimageclassificationcombiningmetalearningwithdeepreinforcementlearning": {
+    "title": "MedSelect: Selective Labeling for Medical Image Classification Combining Meta-Learning with Deep Reinforcement Learning",
+    "url": "https://doi.org/10.48550/arXiv.2103.14339",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "effectofradiologyreportlabelerqualityondeeplearningmodelsforchestxrayinterpretation": {
+    "title": "Effect of Radiology Report Labeler Quality on Deep Learning Models for Chest X-Ray Interpretation",
+    "url": "https://doi.org/10.48550/arXiv.2104.00793",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "learningneighborhoodrepresentationfrommultimodalmultigraphimagetextmobilitygraphandbeyond": {
+    "title": "Learning Neighborhood Representation from Multi-Modal Multi-Graph: Image, Text, Mobility Graph and Beyond",
+    "url": "https://doi.org/10.48550/arXiv.2105.02489",
+    "year": 2021,
+    "doc_type": "paper"
+  },
+  "penetascalabledeeplearningmodelforautomateddiagnosisofpulmonaryembolismusingvolumetricctimaging": {
+    "title": "PENet - a scalable deep-learning model for automated diagnosis of pulmonary embolism using volumetric CT imaging",
+    "url": "https://doi.org/10.1038/s41746-020-0266-y",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "authorcorrectionpenetascalabledeeplearningmodelforautomateddiagnosisofpulmonaryembolismusingvolumetricctimaging": {
+    "title": "Author Correction: PENet - a scalable deep-learning model for automated diagnosis of pulmonary embolism using volumetric CT imaging",
+    "url": "https://doi.org/10.1038/s41746-020-00310-6",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "impactofadeeplearningassistantonthehistopathologicclassificationoflivercancer": {
+    "title": "Impact of a deep learning assistant on the histopathologic classification of liver cancer",
+    "url": "https://doi.org/10.1038/s41746-020-0232-8",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "chexaiddeeplearningassistanceforphysiciandiagnosisoftuberculosisusingchestxraysinpatientswithhiv": {
+    "title": "CheXaid: deep learning assistance for physician diagnosis of tuberculosis using chest x-rays in patients with HIV",
+    "url": "https://doi.org/10.1038/s41746-020-00322-2",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "the1stagriculturevisionchallengemethodsandresults": {
+    "title": "The 1st Agriculture-Vision Challenge: Methods and Results",
+    "url": "https://doi.org/10.48550/arXiv.2004.09754",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "effectivedatafusionwithgeneralizedvegetationindexevidencefromlandcoversegmentationinagriculture": {
+    "title": "Effective Data Fusion with Generalized Vegetation Index: Evidence from Land Cover Segmentation in Agriculture",
+    "url": "https://doi.org/10.48550/arXiv.2005.03743",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "combiningautomaticlabelersandexpertannotationsforaccurateradiologyreportlabelingusingbert": {
+    "title": "Combining Automatic Labelers and Expert Annotations for Accurate Radiology Report Labeling Using BERT",
+    "url": "https://doi.org/10.18653/v1/2020.emnlp-main.117",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "ngboostnaturalgradientboostingforprobabilisticprediction": {
+    "title": "NGBoost: Natural Gradient Boosting for Probabilistic Prediction",
+    "url": "https://doi.org/10.48550/arXiv.1910.03225",
+    "year": 2019,
+    "doc_type": "paper"
+  },
+  "chexphoto10000photosandtransformationsofchestxraysforbenchmarkingdeeplearningrobustness": {
+    "title": "CheXphoto: 10, 000+ Photos and Transformations of Chest X-rays for Benchmarking Deep Learning Robustness",
+    "url": "http://proceedings.mlr.press/v136/phillips20a.html",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "dataaugmentationwithmöbiustransformations": {
+    "title": "Data augmentation with Möbius transformations",
+    "url": "https://doi.org/10.48550/arXiv.2002.02917",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "chexpeditioninvestigatinggeneralizationchallengesfortranslationofchestxrayalgorithmstotheclinicalsetting": {
+    "title": "CheXpedition: Investigating Generalization Challenges for Translation of Chest X-Ray Algorithms to the Clinical Setting",
+    "url": "https://doi.org/10.48550/arXiv.2002.11379",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "chexbertcombiningautomaticlabelersandexpertannotationsforaccurateradiologyreportlabelingusingbert": {
+    "title": "CheXbert: Combining Automatic Labelers and Expert Annotations for Accurate Radiology Report Labeling Using BERT",
+    "url": "https://doi.org/10.48550/arXiv.2004.09167",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "chexphoto10000smartphonephotosandsyntheticphotographictransformationsofchestxraysforbenchmarkingdeeplearningrobustness": {
+    "title": "CheXphoto: 10, 000+ Smartphone Photos and Synthetic Photographic Transformations of Chest X-rays for Benchmarking Deep Learning Robustness",
+    "url": "https://doi.org/10.48550/arXiv.2007.06199",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "dlbclmorphmorphologicalfeaturescomputedusingdeeplearningforanannotateddigitaldlbclimageset": {
+    "title": "DLBCL-Morph: Morphological features computed using deep learning for an annotated digital DLBCL image set",
+    "url": "https://doi.org/10.48550/arXiv.2009.08123",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "shorttermsolarirradianceforecastingusingcalibratedprobabilisticmodels": {
+    "title": "Short-Term Solar Irradiance Forecasting Using Calibrated Probabilistic Models",
+    "url": "https://doi.org/10.48550/arXiv.2010.04715",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "gloflowglobalimagealignmentforcreationofwholeslideimagesforpathologyfromvideo": {
+    "title": "GloFlow: Global Image Alignment for Creation of Whole Slide Images for Pathology from Video",
+    "url": "https://doi.org/10.48550/arXiv.2010.15269",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "forestnetclassifyingdriversofdeforestationinindonesiausingdeeplearningonsatelliteimagery": {
+    "title": "ForestNet: Classifying Drivers of Deforestation in Indonesia using Deep Learning on Satellite Imagery",
+    "url": "https://doi.org/10.48550/arXiv.2011.05479",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "chexphotogenicgeneralizationofdeeplearningmodelsforchestxrayinterpretationtophotosofchestxrays": {
+    "title": "CheXphotogenic: Generalization of Deep Learning Models for Chest X-ray Interpretation to Photos of Chest X-rays",
+    "url": "https://doi.org/10.48550/arXiv.2011.06129",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "ognettowardsaglobaloilandgasinfrastructuredatabaseusingdeeplearningonremotelysensedimagery": {
+    "title": "OGNet: Towards a Global Oil and Gas Infrastructure Database using Deep Learning on Remotely Sensed Imagery",
+    "url": "https://doi.org/10.48550/arXiv.2011.07227",
+    "year": 2020,
+    "doc_type": "paper"
+  },
+  "chexpertalargechestradiographdatasetwithuncertaintylabelsandexpertcomparison": {
+    "title": "CheXpert: A Large Chest Radiograph Dataset with Uncertainty Labels and Expert Comparison",
+    "url": "https://doi.org/10.48550/arXiv.1901.07031",
+    "year": 2019,
+    "doc_type": "paper"
+  },
+  "ambulatoryatrialfibrillationmonitoringusingwearablephotoplethysmographywithdeeplearning": {
+    "title": "Ambulatory Atrial Fibrillation Monitoring Using Wearable Photoplethysmography with Deep Learning",
+    "url": "https://doi.org/10.1145/3292500.3330657",
+    "year": 2019,
+    "doc_type": "paper"
+  },
+  "countdownregressionsharpandcalibratedsurvivalpredictions": {
+    "title": "Countdown Regression: Sharp and Calibrated Survival Predictions",
+    "url": "https://doi.org/10.48550/arXiv.1806.08324",
+    "year": 2018,
+    "doc_type": "paper"
+  },
+  "improvingpalliativecarewithdeeplearning": {
+    "title": "Improving Palliative Care with Deep Learning",
+    "url": "https://doi.org/10.48550/arXiv.1711.06402",
+    "year": 2017,
+    "doc_type": "paper"
+  },
+  "noisinganddenoisingnaturallanguagediversebacktranslationforgrammarcorrection": {
+    "title": "Noising and Denoising Natural Language: Diverse Backtranslation for Grammar Correction",
+    "url": "https://doi.org/10.18653/v1/n18-1057",
+    "year": 2018,
+    "doc_type": "paper"
+  },
+  "predictinginpatientdischargeprioritizationwithelectronichealthrecords": {
+    "title": "Predicting Inpatient Discharge Prioritization With Electronic Health Records",
+    "url": "https://doi.org/10.48550/arXiv.1812.00371",
+    "year": 2018,
+    "doc_type": "paper"
+  },
+  "buildingdnnacousticmodelsforlargevocabularyspeechrecognition": {
+    "title": "Building DNN acoustic models for large vocabulary speech recognition",
+    "url": "https://doi.org/10.1016/j.csl.2016.06.007",
+    "year": 2017,
+    "doc_type": "paper"
+  },
+  "comparingspeechandkeyboardtextentryforshortmessagesintwolanguagesontouchscreenphones": {
+    "title": "Comparing Speech and Keyboard Text Entry for Short Messages in Two Languages on Touchscreen Phones",
+    "url": "https://doi.org/10.1145/3161187",
+    "year": 2017,
+    "doc_type": "paper"
+  },
+  "datanoisingassmoothinginneuralnetworklanguagemodels": {
+    "title": "Data Noising as Smoothing in Neural Network Language Models",
+    "url": "https://doi.org/10.48550/arXiv.1703.02573",
+    "year": 2017,
+    "doc_type": "paper"
+  },
+  "deepvoicerealtimeneuraltexttospeech": {
+    "title": "Deep Voice: Real-time Neural Text-to-Speech",
+    "url": "http://proceedings.mlr.press/v70/arik17a.html",
+    "year": 2017,
+    "doc_type": "paper"
+  },
+  "autonomoushelicopterflightusingreinforcementlearning": {
+    "title": "Autonomous Helicopter Flight Using Reinforcement Learning",
+    "url": "https://doi.org/10.1007/978-0-387-30164-8_45",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "inversereinforcementlearning": {
+    "title": "Inverse Reinforcement Learning",
+    "url": "https://doi.org/10.1007/978-0-387-30164-8_417",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "cardiologistlevelarrhythmiadetectionwithconvolutionalneuralnetworks": {
+    "title": "Cardiologist-Level Arrhythmia Detection with Convolutional Neural Networks",
+    "url": "https://doi.org/10.48550/arXiv.1707.01836",
+    "year": 2017,
+    "doc_type": "paper"
+  },
+  "chexnetradiologistlevelpneumoniadetectiononchestxrayswithdeeplearning": {
+    "title": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+    "url": "https://doi.org/10.48550/arXiv.1711.05225",
+    "year": 2017,
+    "doc_type": "paper"
+  },
+  "muradatasettowardsradiologistlevelabnormalitydetectioninmusculoskeletalradiographs": {
+    "title": "MURA Dataset: Towards Radiologist-Level Abnormality Detection in Musculoskeletal Radiographs",
+    "url": "https://doi.org/10.48550/arXiv.1712.06957",
+    "year": 2017,
+    "doc_type": "paper"
+  },
+  "unsuperviseddeeplearningappliedtobreastdensitysegmentationandmammographicriskscoring": {
+    "title": "Unsupervised Deep Learning Applied to Breast Density Segmentation and Mammographic Risk Scoring",
+    "url": "https://doi.org/10.1109/TMI.2016.2532122",
+    "year": 2016,
+    "doc_type": "paper"
+  },
+  "deeplearningwhatsnext": {
+    "title": "Deep Learning: What's Next",
+    "url": "http://dl.acm.org/citation.cfm?id=2936926",
+    "year": 2016,
+    "doc_type": "paper"
+  },
+  "endtoendpeopledetectionincrowdedscenes": {
+    "title": "End-to-End People Detection in Crowded Scenes",
+    "url": "https://doi.org/10.1109/CVPR.2016.255",
+    "year": 2016,
+    "doc_type": "paper"
+  },
+  "deepspeech2endtoendspeechrecognitioninenglishandmandarin": {
+    "title": "Deep Speech 2: End-to-End Speech Recognition in English and Mandarin",
+    "url": "https://doi.org/10.48550/arXiv.1512.02595",
+    "year": 2015,
+    "doc_type": "paper"
+  },
+  "neurallanguagecorrectionwithcharacterbasedattention": {
+    "title": "Neural Language Correction with Character-Based Attention",
+    "url": "https://doi.org/10.48550/arXiv.1603.09727",
+    "year": 2016,
+    "doc_type": "paper"
+  },
+  "speechis3xfasterthantypingforenglishandmandarintextentryonmobiledevices": {
+    "title": "Speech Is 3x Faster than Typing for English and Mandarin Text Entry on Mobile Devices",
+    "url": "https://doi.org/10.48550/arXiv.1608.07323",
+    "year": 2016,
+    "doc_type": "paper"
+  },
+  "lexiconfreeconversationalspeechrecognitionwithneuralnetworks": {
+    "title": "Lexicon-Free Conversational Speech Recognition with Neural Networks",
+    "url": "https://doi.org/10.3115/v1/n15-1038",
+    "year": 2015,
+    "doc_type": "paper"
+  },
+  "anempiricalevaluationofdeeplearningonhighwaydriving": {
+    "title": "An Empirical Evaluation of Deep Learning on Highway Driving",
+    "url": "https://doi.org/10.48550/arXiv.1504.01716",
+    "year": 2015,
+    "doc_type": "paper"
+  },
+  "driverseatcrowdstrappinglearningtasksforautonomousdriving": {
+    "title": "Driverseat: Crowdstrapping Learning Tasks for Autonomous Driving",
+    "url": "https://doi.org/10.48550/arXiv.1512.01872",
+    "year": 2015,
+    "doc_type": "paper"
+  },
+  "mechatronicdesignofanintegratedrobotichand": {
+    "title": "Mechatronic design of an integrated robotic hand",
+    "url": "https://doi.org/10.1177/0278364913515032",
+    "year": 2014,
+    "doc_type": "paper"
+  },
+  "groundedcompositionalsemanticsforfindinganddescribingimageswithsentences": {
+    "title": "Grounded Compositional Semantics for Finding and Describing Images with Sentences",
+    "url": "https://doi.org/10.1162/tacl_a_00177",
+    "year": 2014,
+    "doc_type": "paper"
+  },
+  "offeringverifiedcredentialsinmassiveopenonlinecoursesmoocsandtechnologytoadvancelearningandlearningresearchubiquitysymposium": {
+    "title": "Offering Verified Credentials in Massive Open Online Courses: MOOCs and technology to advance learning and learning research (Ubiquity symposium)",
+    "url": "https://doi.org/10.1145/2591684",
+    "year": 2014,
+    "doc_type": "paper"
+  },
+  "deeplearningforclassgenericobjectdetection": {
+    "title": "Deep learning for class-generic object detection",
+    "url": "https://doi.org/10.48550/arXiv.1312.6885",
+    "year": 2014,
+    "doc_type": "paper"
+  },
+  "increasingdeepneuralnetworkacousticmodelsizeforlargevocabularycontinuousspeechrecognition": {
+    "title": "Increasing Deep Neural Network Acoustic Model Size for Large Vocabulary Continuous Speech Recognition",
+    "url": "https://doi.org/10.48550/arXiv.1406.7806",
+    "year": 2014,
+    "doc_type": "paper"
+  },
+  "firstpasslargevocabularycontinuousspeechrecognitionusingbidirectionalrecurrentdnns": {
+    "title": "First-Pass Large Vocabulary Continuous Speech Recognition using Bi-Directional Recurrent DNNs",
+    "url": "https://doi.org/10.48550/arXiv.1408.2873",
+    "year": 2014,
+    "doc_type": "paper"
+  },
+  "deepspeechscalingupendtoendspeechrecognition": {
+    "title": "Deep Speech: Scaling up end-to-end speech recognition",
+    "url": "https://doi.org/10.48550/arXiv.1412.5567",
+    "year": 2014,
+    "doc_type": "paper"
+  },
+  "parsingwithcompositionalvectorgrammars": {
+    "title": "Parsing with Compositional Vector Grammars",
+    "url": "https://aclanthology.org/P13-1045/",
+    "year": 2013,
+    "doc_type": "paper"
+  },
+  "theonlinerevolutioneducationforeveryone": {
+    "title": "The online revolution: education for everyone",
+    "url": "https://doi.org/10.1145/2487575.2492148",
+    "year": 2013,
+    "doc_type": "paper"
+  },
+  "tunedmodelsofpeerassessmentinmoocs": {
+    "title": "Tuned Models of Peer Assessment in MOOCs",
+    "url": "https://doi.org/10.48550/arXiv.1307.2579",
+    "year": 2013,
+    "doc_type": "paper"
+  },
+  "recursivedeepmodelsforsemanticcompositionalityoverasentimenttreebank": {
+    "title": "Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank",
+    "url": "https://doi.org/10.18653/v1/d13-1170",
+    "year": 2013,
+    "doc_type": "paper"
+  },
+  "deeplearningwithcotshpcsystems": {
+    "title": "Deep learning with COTS HPC systems",
+    "url": "http://proceedings.mlr.press/v28/coates13.html",
+    "year": 2013,
+    "doc_type": "paper"
+  },
+  "reasoningwithneuraltensornetworksforknowledgebasecompletion": {
+    "title": "Reasoning With Neural Tensor Networks for Knowledge Base Completion",
+    "url": "https://proceedings.neurips.cc/paper/2013/hash/b337e84de8752b27eda3a12363109e80-Abstract.html",
+    "year": 2013,
+    "doc_type": "paper"
+  },
+  "zeroshotlearningthroughcrossmodaltransfer": {
+    "title": "Zero-Shot Learning Through Cross-Modal Transfer",
+    "url": "https://doi.org/10.48550/arXiv.1301.3666",
+    "year": 2013,
+    "doc_type": "paper"
+  },
+  "learningnewfactsfromknowledgebaseswithneuraltensornetworksandsemanticwordvectors": {
+    "title": "Learning New Facts From Knowledge Bases With Neural Tensor Networks and Semantic Word Vectors",
+    "url": "https://doi.org/10.48550/arXiv.1301.3618",
+    "year": 2013,
+    "doc_type": "paper"
+  },
+  "pegasusapolicysearchmethodforlargemdpsandpomdps": {
+    "title": "PEGASUS: A policy search method for large MDPs and POMDPs",
+    "url": "https://dslpitt.org/uai/displayArticleDetails.jsp?mmnu=1&smnu=2&article_id=48&proceeding_id=16",
+    "year": 2000,
+    "doc_type": "paper"
+  },
+  "aninformationtheoreticanalysisofhardandsoftassignmentmethodsforclustering": {
+    "title": "An Information-Theoretic Analysis of Hard and Soft Assignment Methods for Clustering",
+    "url": "https://dslpitt.org/uai/displayArticleDetails.jsp?mmnu=1&smnu=2&article_id=322&proceeding_id=13",
+    "year": 1997,
+    "doc_type": "paper"
+  },
+  "improvingwordrepresentationsviaglobalcontextandmultiplewordprototypes": {
+    "title": "Improving Word Representations via Global Context and Multiple Word Prototypes",
+    "url": "https://aclanthology.org/P12-1092/",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "semanticcompositionalitythroughrecursivematrixvectorspaces": {
+    "title": "Semantic Compositionality through Recursive Matrix-Vector Spaces",
+    "url": "https://aclanthology.org/D12-1110/",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "buildinghighlevelfeaturesusinglargescaleunsupervisedlearning": {
+    "title": "Building high-level features using large scale unsupervised learning",
+    "url": "https://doi.org/10.48550/arXiv.1112.6209",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "endtoendtextrecognitionwithconvolutionalneuralnetworks": {
+    "title": "End-to-end text recognition with convolutional neural networks",
+    "url": "https://ieeexplore.ieee.org/document/6460871/",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "recurrentneuralnetworksfornoisereductioninrobustasr": {
+    "title": "Recurrent Neural Networks for Noise Reduction in Robust ASR",
+    "url": "https://doi.org/10.21437/Interspeech.2012-6",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "convolutionalrecursivedeeplearningfor3dobjectclassification": {
+    "title": "Convolutional-Recursive Deep Learning for 3D Object Classification",
+    "url": "https://proceedings.neurips.cc/paper/2012/hash/3eae62bba9ddf64f69d49dc48e2dd214-Abstract.html",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "largescaledistributeddeepnetworks": {
+    "title": "Large Scale Distributed Deep Networks",
+    "url": "https://proceedings.neurips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "emergenceofobjectselectivefeaturesinunsupervisedfeaturelearning": {
+    "title": "Emergence of Object-Selective Features in Unsupervised Feature Learning",
+    "url": "https://proceedings.neurips.cc/paper/2012/hash/39e4973ba3321b80f37d9b55f63ed8b8-Abstract.html",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "deeplearningofinvariantfeaturesviasimulatedfixationsinvideo": {
+    "title": "Deep Learning of Invariant Features via Simulated Fixations in Video",
+    "url": "https://proceedings.neurips.cc/paper/2012/hash/13d7dc096493e1f77fb4ccf3eaf79df1-Abstract.html",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "learningfeaturerepresentationswithkmeans": {
+    "title": "Learning Feature Representations with K-Means",
+    "url": "https://doi.org/10.1007/978-3-642-35289-8_30",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "proceedingsofthetwentyfifthconferenceonuncertaintyinartificialintelligence2009": {
+    "title": "Proceedings of the Twenty-Fifth Conference on Uncertainty in Artificial Intelligence (2009)",
+    "url": "https://doi.org/10.48550/arXiv.1206.3959",
+    "year": 2012,
+    "doc_type": "paper"
+  },
+  "shiftinvariancesparsecodingforaudioclassification": {
+    "title": "Shift-Invariance Sparse Coding for Audio Classification",
+    "url": "https://dl.acm.org/doi/10.5555/3020488.3020507",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "learningfactorgraphsinpolynomialtimesamplecomplexity": {
+    "title": "Learning Factor Graphs in Polynomial Time & Sample Complexity",
+    "url": "https://dslpitt.org/uai/displayArticleDetails.jsp?mmnu=1&smnu=2&article_id=1199&proceeding_id=21",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "unsupervisedlearningofhierarchicalrepresentationswithconvolutionaldeepbeliefnetworks": {
+    "title": "Unsupervised learning of hierarchical representations with convolutional deep belief networks",
+    "url": "https://doi.org/10.1145/2001269.2001295",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "thestanfordlittledogalearningandrapidreplanningapproachtoquadrupedlocomotion": {
+    "title": "The Stanford LittleDog: A learning and rapid replanning approach to quadruped locomotion",
+    "url": "https://doi.org/10.1177/0278364910390537",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "learningwordvectorsforsentimentanalysis": {
+    "title": "Learning Word Vectors for Sentiment Analysis",
+    "url": "https://aclanthology.org/P11-1015/",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "learninghierarchicalinvariantspatiotemporalfeaturesforactionrecognitionwithindependentsubspaceanalysis": {
+    "title": "Learning hierarchical invariant spatio-temporal features for action recognition with independent subspace analysis",
+    "url": "https://doi.org/10.1109/CVPR.2011.5995496",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "semisupervisedrecursiveautoencodersforpredictingsentimentdistributions": {
+    "title": "Semi-Supervised Recursive Autoencoders for Predicting Sentiment Distributions",
+    "url": "https://aclanthology.org/D11-1014/",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "textdetectionandcharacterrecognitioninsceneimageswithunsupervisedfeaturelearning": {
+    "title": "Text Detection and Character Recognition in Scene Images with Unsupervised Feature Learning",
+    "url": "https://doi.org/10.1109/ICDAR.2011.95",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "parsingnaturalscenesandnaturallanguagewithrecursiveneuralnetworks": {
+    "title": "Parsing Natural Scenes and Natural Language with Recursive Neural Networks",
+    "url": "https://icml.cc/2011/papers/125_icmlpaper.pdf",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "onoptimizationmethodsfordeeplearning": {
+    "title": "On optimization methods for deep learning",
+    "url": "https://icml.cc/2011/papers/210_icmlpaper.pdf",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "multimodaldeeplearning": {
+    "title": "Multimodal Deep Learning",
+    "url": "https://icml.cc/2011/papers/399_icmlpaper.pdf",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "theimportanceofencodingversustrainingwithsparsecodingandvectorquantization": {
+    "title": "The Importance of Encoding Versus Training with Sparse Coding and Vector Quantization",
+    "url": "https://icml.cc/2011/papers/485_icmlpaper.pdf",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "onrandomweightsandunsupervisedfeaturelearning": {
+    "title": "On Random Weights and Unsupervised Feature Learning",
+    "url": "https://icml.cc/2011/papers/551_icmlpaper.pdf",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "learningdeepenergymodels": {
+    "title": "Learning Deep Energy Models",
+    "url": "https://icml.cc/2011/papers/557_icmlpaper.pdf",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "graspingwithapplicationtoanautonomouscheckoutrobot": {
+    "title": "Grasping with application to an autonomous checkout robot",
+    "url": "https://doi.org/10.1109/ICRA.2011.5980287",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "autonomoussignreadingforsemanticmapping": {
+    "title": "Autonomous sign reading for semantic mapping",
+    "url": "https://doi.org/10.1109/ICRA.2011.5980523",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "alowcostcompliant7dofroboticmanipulator": {
+    "title": "A low-cost compliant 7-DOF robotic manipulator",
+    "url": "https://doi.org/10.1109/ICRA.2011.5980332",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "dynamicpoolingandunfoldingrecursiveautoencodersforparaphrasedetection": {
+    "title": "Dynamic Pooling and Unfolding Recursive Autoencoders for Paraphrase Detection",
+    "url": "https://proceedings.neurips.cc/paper/2011/hash/3335881e06d4d23091389226225e17c7-Abstract.html",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "icawithreconstructioncostforefficientovercompletefeaturelearning": {
+    "title": "ICA with Reconstruction Cost for Efficient Overcomplete Feature Learning",
+    "url": "https://proceedings.neurips.cc/paper/2011/hash/233509073ed3432027d48b1a83f5fbd2-Abstract.html",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "sparsefiltering": {
+    "title": "Sparse Filtering",
+    "url": "https://proceedings.neurips.cc/paper/2011/hash/192fc044e74dffea144f9ac5dc9f3395-Abstract.html",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "unsupervisedlearningmodelsofprimarycorticalreceptivefieldsandreceptivefieldplasticity": {
+    "title": "Unsupervised learning models of primary cortical receptive fields and receptive field plasticity",
+    "url": "https://proceedings.neurips.cc/paper/2011/hash/e19347e1c3ca0c0b97de5fb3b690855a-Abstract.html",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "selectingreceptivefieldsindeepnetworks": {
+    "title": "Selecting Receptive Fields in Deep Networks",
+    "url": "https://proceedings.neurips.cc/paper/2011/hash/6c1da886822c67822bcf3679d04369fa-Abstract.html",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "ananalysisofsinglelayernetworksinunsupervisedfeaturelearning": {
+    "title": "An Analysis of Single-Layer Networks in Unsupervised Feature Learning",
+    "url": "http://proceedings.mlr.press/v15/coates11a/coates11a.pdf",
+    "year": 2011,
+    "doc_type": "paper"
+  },
+  "autonomoushelicopteraerobaticsthroughapprenticeshiplearning": {
+    "title": "Autonomous Helicopter Aerobatics through Apprenticeship Learning",
+    "url": "https://doi.org/10.1177/0278364910371999",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "lowcostmanipulationpoweredbyros": {
+    "title": "Low-Cost Manipulation Powered by ROS",
+    "url": "http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2343",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "asteinertreeapproachtoefficientobjectdetection": {
+    "title": "A Steiner tree approach to efficient object detection",
+    "url": "https://doi.org/10.1109/CVPR.2010.5540097",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "multicameraobjectdetectionforrobotics": {
+    "title": "Multi-camera object detection for robotics",
+    "url": "https://doi.org/10.1109/ROBOT.2010.5509644",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "autonomousoperationofnovelelevatorsforrobotnavigation": {
+    "title": "Autonomous operation of novel elevators for robot navigation",
+    "url": "https://doi.org/10.1109/ROBOT.2010.5509466",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "aprobabilisticapproachtomixedopenloopandclosedloopcontrolwithapplicationtoextremeautonomousdriving": {
+    "title": "A probabilistic approach to mixed open-loop and closed-loop control, with application to extreme autonomous driving",
+    "url": "https://doi.org/10.1109/ROBOT.2010.5509562",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "learningtograspobjectswithmultiplecontactpoints": {
+    "title": "Learning to grasp objects with multiple contact points",
+    "url": "https://doi.org/10.1109/ROBOT.2010.5509508",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "graspingnovelobjectswithdepthsegmentation": {
+    "title": "Grasping novel objects with depth segmentation",
+    "url": "https://doi.org/10.1109/IROS.2010.5650493",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "learningtoopennewdoors": {
+    "title": "Learning to open new doors",
+    "url": "https://doi.org/10.1109/IROS.2010.5649847",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "lowcostaccelerometersforroboticmanipulatorperception": {
+    "title": "Low-cost accelerometers for robotic manipulator perception",
+    "url": "https://doi.org/10.1109/IROS.2010.5649804",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "energydisaggregationviadiscriminativesparsecoding": {
+    "title": "Energy Disaggregation via Discriminative Sparse Coding",
+    "url": "https://proceedings.neurips.cc/paper/2010/hash/7810ccd41bf26faaa2c4e1f20db70a71-Abstract.html",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "tiledconvolutionalneuralnetworks": {
+    "title": "Tiled convolutional neural networks",
+    "url": "https://proceedings.neurips.cc/paper/2010/hash/01f78be6f7cad02658508fe4616098a9-Abstract.html",
+    "year": 2010,
+    "doc_type": "paper"
+  },
+  "guesteditorialspecialissueonrobotlearningparta": {
+    "title": "Guest editorial: Special issue on robot learning, Part A",
+    "url": "https://doi.org/10.1007/s10514-009-9122-2",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "guesteditorialspecialissueonrobotlearningpartb": {
+    "title": "Guest editorial: Special issue on robot learning, Part B",
+    "url": "https://doi.org/10.1007/s10514-009-9131-1",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "apprenticeshiplearningforhelicoptercontrol": {
+    "title": "Apprenticeship learning for helicopter control",
+    "url": "https://doi.org/10.1145/1538788.1538812",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "make3dlearning3dscenestructurefromasinglestillimage": {
+    "title": "Make3D: Learning 3D Scene Structure from a Single Still Image",
+    "url": "https://doi.org/10.1109/TPAMI.2008.132",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "amajorizationminimizationalgorithmformultiplehyperparameterlearning": {
+    "title": "A majorization-minimization algorithm for (multiple) hyperparameter learning",
+    "url": "https://doi.org/10.1145/1553374.1553415",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "nearbayesianexplorationinpolynomialtime": {
+    "title": "Near-Bayesian exploration in polynomial time",
+    "url": "https://doi.org/10.1145/1553374.1553441",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "regularizationandfeatureselectioninleastsquarestemporaldifferencelearning": {
+    "title": "Regularization and feature selection in least-squares temporal difference learning",
+    "url": "https://doi.org/10.1145/1553374.1553442",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "convolutionaldeepbeliefnetworksforscalableunsupervisedlearningofhierarchicalrepresentations": {
+    "title": "Convolutional deep belief networks for scalable unsupervised learning of hierarchical representations",
+    "url": "https://doi.org/10.1145/1553374.1553453",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "largescaledeepunsupervisedlearningusinggraphicsprocessors": {
+    "title": "Large-scale deep unsupervised learning using graphics processors",
+    "url": "https://doi.org/10.1145/1553374.1553486",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "learning3dobjectorientationfromimages": {
+    "title": "Learning 3-D object orientation from images",
+    "url": "https://doi.org/10.1109/ROBOT.2009.5152855",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "stereovisionandterrainmodelingforquadrupedrobots": {
+    "title": "Stereo vision and terrain modeling for quadruped robots",
+    "url": "https://doi.org/10.1109/ROBOT.2009.5152795",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "taskspacetrajectoriesviacubicsplineoptimization": {
+    "title": "Task-space trajectories via cubic spline optimization",
+    "url": "https://doi.org/10.1109/ROBOT.2009.5152554",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "learningsoundlocationfromasinglemicrophone": {
+    "title": "Learning sound location from a single microphone",
+    "url": "https://doi.org/10.1109/ROBOT.2009.5152861",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "reactivegraspingusingopticalproximitysensors": {
+    "title": "Reactive grasping using optical proximity sensors",
+    "url": "https://doi.org/10.1109/ROBOT.2009.5152849",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "highaccuracy3dsensingformobilemanipulationimprovingobjectdetectionanddooropening": {
+    "title": "High-accuracy 3D sensing for mobile manipulation: Improving object detection and door opening",
+    "url": "https://doi.org/10.1109/ROBOT.2009.5152750",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "exponentialfamilysparsecodingwithapplicationtoselftaughtlearning": {
+    "title": "Exponential Family Sparse Coding with Application to Self-taught Learning",
+    "url": "http://ijcai.org/Proceedings/09/Papers/188.pdf",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "jointcalibrationofmultiplesensors": {
+    "title": "Joint calibration of multiple sensors",
+    "url": "https://doi.org/10.1109/IROS.2009.5354272",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "scalablelearningforobjectdetectionwithgpuhardware": {
+    "title": "Scalable learning for object detection with GPU hardware",
+    "url": "https://doi.org/10.1109/IROS.2009.5354084",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "measuringinvariancesindeepnetworks": {
+    "title": "Measuring Invariances in Deep Networks",
+    "url": "https://proceedings.neurips.cc/paper/2009/hash/428fca9bc1921c25c5121f9da7815cde-Abstract.html",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "unsupervisedfeaturelearningforaudioclassificationusingconvolutionaldeepbeliefnetworks": {
+    "title": "Unsupervised feature learning for audio classification using convolutional deep belief networks",
+    "url": "https://proceedings.neurips.cc/paper/2009/hash/a113c1ecd3cace2237256f4c712f61b5-Abstract.html",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "policysearchviathesignedderivative": {
+    "title": "Policy search via the signed derivative",
+    "url": "http://www.roboticsproceedings.org/rss05/p27.html",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "i23rapidinteractive3dreconstructionfromasingleimage": {
+    "title": "i23 - Rapid Interactive 3D Reconstruction from a Single Image",
+    "url": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "uai2009proceedingsofthetwentyfifthconferenceonuncertaintyinartificialintelligencemontrealqccanadajune18212009": {
+    "title": "UAI 2009, Proceedings of the Twenty-Fifth Conference on Uncertainty in Artificial Intelligence, Montreal, QC, Canada, June 18-21, 2009",
+    "url": "https://www.auai.org/uai2009/proceedings.html",
+    "year": 2009,
+    "doc_type": "paper"
+  },
+  "3ddepthreconstructionfromasinglestillimage": {
+    "title": "3-D Depth Reconstruction from a Single Still Image",
+    "url": "https://doi.org/10.1007/s11263-007-0071-y",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "roboticgraspingofnovelobjectsusingvision": {
+    "title": "Robotic Grasping of Novel Objects using Vision",
+    "url": "https://doi.org/10.1177/0278364907087172",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "afastdatacollectionandaugmentationprocedureforobjectrecognition": {
+    "title": "A Fast Data Collection and Augmentation Procedure for Object Recognition",
+    "url": "http://www.aaai.org/Library/AAAI/2008/aaai08-222.php",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "learninggraspstrategieswithpartialshapeinformation": {
+    "title": "Learning Grasp Strategies with Partial Shape Information",
+    "url": "http://www.aaai.org/Library/AAAI/2008/aaai08-246.php",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "make3ddepthperceptionfromasinglestillimage": {
+    "title": "Make3D: Depth Perception from a Single Still Image",
+    "url": "http://www.aaai.org/Library/AAAI/2008/aaai08-265.php",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "cheapandfastbutisitgoodevaluatingnonexpertannotationsfornaturallanguagetasks": {
+    "title": "Cheap and Fast - But is it Good? Evaluating Non-Expert Annotations for Natural Language Tasks",
+    "url": "https://aclanthology.org/D08-1027/",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "learningforcontrolfrommultipledemonstrations": {
+    "title": "Learning for control from multiple demonstrations",
+    "url": "https://doi.org/10.1145/1390156.1390175",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "spaceindexeddynamicprogramminglearningtofollowtrajectories": {
+    "title": "Space-indexed dynamic programming: learning to follow trajectories",
+    "url": "https://doi.org/10.1145/1390156.1390218",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "acontrolarchitectureforquadrupedlocomotionoverroughterrain": {
+    "title": "A control architecture for quadruped locomotion over rough terrain",
+    "url": "https://doi.org/10.1109/ROBOT.2008.4543305",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "apprenticeshiplearningformotionplanningwithapplicationtoparkinglotnavigation": {
+    "title": "Apprenticeship learning for motion planning with application to parking lot navigation",
+    "url": "https://doi.org/10.1109/IROS.2008.4651222",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "autonomousautorotationofanrchelicopter": {
+    "title": "Autonomous Autorotation of an RC Helicopter",
+    "url": "https://doi.org/10.1007/978-3-642-00196-3_45",
+    "year": 2008,
+    "doc_type": "paper"
+  },
+  "autonomoushelicoptertrackingandlocalizationusingaselfsurveyingcameraarray": {
+    "title": "Autonomous Helicopter Tracking and Localization Using a Self-Surveying Camera Array",
+    "url": "https://doi.org/10.1007/978-3-540-33453-8_3",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "learningtomergewordsenses": {
+    "title": "Learning to Merge Word Senses",
+    "url": "https://aclanthology.org/D07-1107/",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "learning3dscenestructurefromasinglestillimage": {
+    "title": "Learning 3-D Scene Structure from a Single Still Image",
+    "url": "https://doi.org/10.1109/ICCV.2007.4408828",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "3dreconstructionfromsparseviewsusingmonocularvision": {
+    "title": "3-D Reconstruction from Sparse Views using Monocular Vision",
+    "url": "https://doi.org/10.1109/ICCV.2007.4409219",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "selftaughtlearningtransferlearningfromunlabeleddata": {
+    "title": "Self-taught learning: transfer learning from unlabeled data",
+    "url": "https://doi.org/10.1145/1273496.1273592",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "peripheralfovealvisionforrealtimeobjectrecognitionandtrackinginvideo": {
+    "title": "Peripheral-Foveal Vision for Real-time Object Recognition and Tracking in Video",
+    "url": "http://ijcai.org/Proceedings/07/Papers/341.pdf",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "probabilisticmobilemanipulationindynamicenvironmentswithapplicationtoopeningdoors": {
+    "title": "Probabilistic Mobile Manipulation in Dynamic Environments, with Application to Opening Doors",
+    "url": "http://ijcai.org/Proceedings/07/Papers/351.pdf",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "depthestimationusingmonocularandstereocues": {
+    "title": "Depth Estimation Using Monocular and Stereo Cues",
+    "url": "http://ijcai.org/Proceedings/07/Papers/354.pdf",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "afactorgraphmodelforsoftwarebugfinding": {
+    "title": "A Factor Graph Model for Software Bug Finding",
+    "url": "http://ijcai.org/Proceedings/07/Papers/404.pdf",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "avisionbasedsystemforgraspingnovelobjectsinclutteredenvironments": {
+    "title": "A Vision-Based System for Grasping Novel Objects in Cluttered Environments",
+    "url": "https://doi.org/10.1007/978-3-642-14743-2_28",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "efficientmultiplehyperparameterlearningforloglinearmodels": {
+    "title": "Efficient multiple hyperparameter learning for log-linear models",
+    "url": "https://proceedings.neurips.cc/paper/2007/hash/851ddf5058cf22df63d3344ad89919cf-Abstract.html",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "hierarchicalapprenticeshiplearningwithapplicationtoquadrupedlocomotion": {
+    "title": "Hierarchical Apprenticeship Learning with Application to Quadruped Locomotion",
+    "url": "https://proceedings.neurips.cc/paper/2007/hash/54a367d629152b720749e187b3eaa11b-Abstract.html",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "sparsedeepbeliefnetmodelforvisualareav2": {
+    "title": "Sparse deep belief net model for visual area V2",
+    "url": "https://proceedings.neurips.cc/paper/2007/hash/4daa3db355ef2b0e64b472968cb70f0d-Abstract.html",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "learningomnidirectionalpathfollowingusingdimensionalityreduction": {
+    "title": "Learning omnidirectional path following using dimensionality reduction",
+    "url": "http://www.roboticsproceedings.org/rss03/p33.html",
+    "year": 2007,
+    "doc_type": "paper"
+  },
+  "learningfactorgraphsinpolynomialtimeandsamplecomplexity": {
+    "title": "Learning Factor Graphs in Polynomial Time and Sample Complexity",
+    "url": "https://jmlr.org/papers/v7/abbeel06a.html",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "efficientl1regularizedlogisticregression": {
+    "title": "Efficient L1 Regularized Logistic Regression",
+    "url": "http://www.aaai.org/Library/AAAI/2006/aaai06-064.php",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "semantictaxonomyinductionfromheterogenousevidence": {
+    "title": "Semantic Taxonomy Induction from Heterogenous Evidence",
+    "url": "https://aclanthology.org/P06-1101/",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "reinforcementlearningandapprenticeshiplearningforroboticcontrol": {
+    "title": "Reinforcement Learning and Apprenticeship Learning for Robotic Control",
+    "url": "https://doi.org/10.1007/11893318_3",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "grouptimepreferencebasedgroupscheduling": {
+    "title": "groupTime: preference based group scheduling",
+    "url": "https://doi.org/10.1145/1124772.1124929",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "adynamicbayesiannetworkmodelforautonomous3dreconstructionfromasingleindoorimage": {
+    "title": "A Dynamic Bayesian Network Model for Autonomous 3D Reconstruction from a Single Indoor Image",
+    "url": "https://doi.org/10.1109/CVPR.2006.23",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "solvingtheproblemofcascadingerrorsapproximatebayesianinferenceforlinguisticannotationpipelines": {
+    "title": "Solving the Problem of Cascading Errors: Approximate Bayesian Inference for Linguistic Annotation Pipelines",
+    "url": "https://aclanthology.org/W06-1673/",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "usinginaccuratemodelsinreinforcementlearning": {
+    "title": "Using inaccurate models in reinforcement learning",
+    "url": "https://doi.org/10.1145/1143844.1143845",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "constructinginformativepriorsusingtransferlearning": {
+    "title": "Constructing informative priors using transfer learning",
+    "url": "https://doi.org/10.1145/1143844.1143934",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "bayesianestimationforautonomousobjectmanipulationbasedontactilesensors": {
+    "title": "Bayesian Estimation for Autonomous Object Manipulation based on Tactile Sensors",
+    "url": "https://doi.org/10.1109/ROBOT.2006.1641793",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "quadrupedrobotobstaclenegotiationviareinforcementlearning": {
+    "title": "Quadruped Robot Obstacle Negotiation via Reinforcement Learning",
+    "url": "https://doi.org/10.1109/ROBOT.2006.1642158",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "havewemetmdpbasedspeakeridforrobotdialogue": {
+    "title": "Have we met? MDP based speaker ID for robot dialogue",
+    "url": "https://doi.org/10.21437/Interspeech.2006-147",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "learningtograspnovelobjectsusingvision": {
+    "title": "Learning to Grasp Novel Objects Using Vision",
+    "url": "https://doi.org/10.1007/978-3-540-77457-0_4",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "anapplicationofreinforcementlearningtoaerobatichelicopterflight": {
+    "title": "An Application of Reinforcement Learning to Aerobatic Helicopter Flight",
+    "url": "https://proceedings.neurips.cc/paper/2006/hash/98c39996bf1543e974747a2549b3107c-Abstract.html",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "mapreduceformachinelearningonmulticore": {
+    "title": "Map-Reduce for Machine Learning on Multicore",
+    "url": "https://proceedings.neurips.cc/paper/2006/hash/77ee3bc58ce560b86c2b59363281e914-Abstract.html",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "efficientsparsecodingalgorithms": {
+    "title": "Efficient sparse coding algorithms",
+    "url": "https://proceedings.neurips.cc/paper/2006/hash/2d71b2ae158c7c5912cc0bbde2bb9d95-Abstract.html",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "roboticgraspingofnovelobjects": {
+    "title": "Robotic Grasping of Novel Objects",
+    "url": "https://proceedings.neurips.cc/paper/2006/hash/22722a343513ed45f14905eb07621686-Abstract.html",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "fromuncertaintytobeliefinferringthespecificationwithin": {
+    "title": "From Uncertainty to Belief: Inferring the Specification Within",
+    "url": "http://www.usenix.org/events/osdi06/tech/kremenek.html",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "contextualsearchandnamedisambiguationinemailusinggraphs": {
+    "title": "Contextual search and name disambiguation in email using graphs",
+    "url": "https://doi.org/10.1145/1148170.1148179",
+    "year": 2006,
+    "doc_type": "paper"
+  },
+  "thefirstconferenceonemailandantispam": {
+    "title": "The First Conference on E-mail and Anti-Spam",
+    "url": "https://doi.org/10.1609/aimag.v26i1.1803",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "robusttextualinferencevialearningandabductivereasoning": {
+    "title": "Robust Textual Inference Via Learning and Abductive Reasoning",
+    "url": "http://www.aaai.org/Library/AAAI/2005/aaai05-174.php",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "spamdeobfuscationusingahiddenmarkovmodel": {
+    "title": "Spam Deobfuscation using a Hidden Markov Model",
+    "url": "http://www.ceas.cc/papers-2005/166.pdf",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "discriminativelearningofmarkovrandomfieldsforsegmentationof3dscandata": {
+    "title": "Discriminative Learning of Markov Random Fields for Segmentation of 3D Scan Data",
+    "url": "https://doi.org/10.1109/CVPR.2005.133",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "explorationandapprenticeshiplearninginreinforcementlearning": {
+    "title": "Exploration and apprenticeship learning in reinforcement learning",
+    "url": "https://doi.org/10.1145/1102351.1102352",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "highspeedobstacleavoidanceusingmonocularvisionandreinforcementlearning": {
+    "title": "High speed obstacle avoidance using monocular vision and reinforcement learning",
+    "url": "https://doi.org/10.1145/1102351.1102426",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "automaticsingleimage3dreconstructionsofindoormanhattanworldscenes": {
+    "title": "Automatic Single-Image 3d Reconstructions of Indoor Manhattan World Scenes",
+    "url": "https://doi.org/10.1007/978-3-540-48113-3_28",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "robusttextualinferenceviagraphmatching": {
+    "title": "Robust Textual Inference via Graph Matching",
+    "url": "https://aclanthology.org/H05-1049/",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "learningvehiculardynamicswithapplicationtomodelinghelicopters": {
+    "title": "Learning vehicular dynamics, with application to modeling helicopters",
+    "url": "https://proceedings.neurips.cc/paper/2005/hash/09b69adcd7cbae914c6204984097d2da-Abstract.html",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "onlocalrewardsandscalingdistributedreinforcementlearning": {
+    "title": "On Local Rewards and Scaling Distributed Reinforcement Learning",
+    "url": "https://proceedings.neurips.cc/paper/2005/hash/02180771a9b609a26dcea07f272e141f-Abstract.html",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "transferlearningfortextclassification": {
+    "title": "Transfer learning for text classification",
+    "url": "https://proceedings.neurips.cc/paper/2005/hash/bf2fb7d1825a1df3ca308ad0bf48591e-Abstract.html",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "learningdepthfromsinglemonocularimages": {
+    "title": "Learning Depth from Single Monocular Images",
+    "url": "https://proceedings.neurips.cc/paper/2005/hash/17d8da815fa21c57af9829fb0a869602-Abstract.html",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "fastgaussianprocessregressionusingkdtrees": {
+    "title": "Fast Gaussian Process Regression using KD-Trees",
+    "url": "https://proceedings.neurips.cc/paper/2005/hash/6775a0635c302542da2c32aa19d86be0-Abstract.html",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "discriminativetrainingofkalmanfilters": {
+    "title": "Discriminative Training of Kalman Filters",
+    "url": "http://www.roboticsproceedings.org/rss01/p38.html",
+    "year": 2005,
+    "doc_type": "paper"
+  },
+  "simultaneouslocalizationandmappingwithsparseextendedinformationfilters": {
+    "title": "Simultaneous Localization and Mapping with Sparse Extended Information Filters",
+    "url": "https://doi.org/10.1177/0278364904045479",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "apprenticeshiplearningviainversereinforcementlearning": {
+    "title": "Apprenticeship learning via inverse reinforcement learning",
+    "url": "https://doi.org/10.1145/1015330.1015430",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "onlineandbatchlearningofpseudometrics": {
+    "title": "Online and batch learning of pseudo-metrics",
+    "url": "https://doi.org/10.1145/1015330.1015376",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "learningrandomwalkmodelsforinducingworddependencydistributions": {
+    "title": "Learning random walk models for inducing word dependency distributions",
+    "url": "https://doi.org/10.1145/1015330.1015442",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "autonomousinvertedhelicopterflightviareinforcementlearning": {
+    "title": "Autonomous Inverted Helicopter Flight via Reinforcement Learning",
+    "url": "https://doi.org/10.1007/11552246_35",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "learningfirstordermarkovmodelsforcontrol": {
+    "title": "Learning first-order Markov models for control",
+    "url": "https://proceedings.neurips.cc/paper/2004/hash/02f657d55eaf1c4840ce8d66fcdaf90c-Abstract.html",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "onlineboundsforbayesianalgorithms": {
+    "title": "Online Bounds for Bayesian Algorithms",
+    "url": "https://proceedings.neurips.cc/paper/2004/hash/c60d870eaad6a3946ab3e8734466e532-Abstract.html",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "stableadaptivecontrolwithonlinelearning": {
+    "title": "Stable adaptive control with online learning",
+    "url": "https://proceedings.neurips.cc/paper/2004/hash/8e68c3c7bf14ad0bcaba52babfa470bd-Abstract.html",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "learningsyntacticpatternsforautomatichypernymdiscovery": {
+    "title": "Learning Syntactic Patterns for Automatic Hypernym Discovery",
+    "url": "https://proceedings.neurips.cc/paper/2004/hash/358aee4cc897452c00244351e4d91f69-Abstract.html",
+    "year": 2004,
+    "doc_type": "paper"
+  },
+  "latentdirichletallocation": {
+    "title": "Latent Dirichlet Allocation",
+    "url": "https://proceedings.neurips.cc/paper/2001/hash/296472c9542ad4d4788d543508116cbc-Abstract.html",
+    "year": 2001,
+    "doc_type": "paper"
+  },
+  "classificationwithhybridgenerativediscriminativemodels": {
+    "title": "Classification with Hybrid Generative/Discriminative Models",
+    "url": "https://proceedings.neurips.cc/paper/2003/hash/b53477c2821c1bf0da5d40e57b870d35-Abstract.html",
+    "year": 2003,
+    "doc_type": "paper"
+  },
+  "autonomoushelicopterflightviareinforcementlearning": {
+    "title": "Autonomous Helicopter Flight via Reinforcement Learning",
+    "url": "https://proceedings.neurips.cc/paper/2003/hash/b427426b8acd2c2e53827970f2c2f526-Abstract.html",
+    "year": 2003,
+    "doc_type": "paper"
+  },
+  "policysearchbydynamicprogramming": {
+    "title": "Policy Search by Dynamic Programming",
+    "url": "https://proceedings.neurips.cc/paper/2003/hash/3837a451cd0abc5ce4069304c5442c87-Abstract.html",
+    "year": 2003,
+    "doc_type": "paper"
+  },
+  "asparsesamplingalgorithmfornearoptimalplanninginlargemarkovdecisionprocesses": {
+    "title": "A Sparse Sampling Algorithm for Near-Optimal Planning in Large Markov Decision Processes",
+    "url": "http://ijcai.org/Proceedings/99-2/Papers/093.pdf",
+    "year": 1999,
+    "doc_type": "paper"
+  },
+  "distancemetriclearningwithapplicationtoclusteringwithsideinformation": {
+    "title": "Distance Metric Learning with Application to Clustering with Side-Information",
+    "url": "https://proceedings.neurips.cc/paper/2002/hash/c3e4035af2a1cde9f21e1ae1951ac80b-Abstract.html",
+    "year": 2002,
+    "doc_type": "paper"
+  },
+  "webquestionansweringismorealwaysbetter": {
+    "title": "Web question answering: is more always better?",
+    "url": "https://doi.org/10.1145/564376.564428",
+    "year": 2002,
+    "doc_type": "paper"
+  },
+  "simultaneousmappingandlocalizationwithsparseextendedinformationfilterstheoryandinitialresults": {
+    "title": "Simultaneous Mapping and Localization with Sparse Extended Information Filters: Theory and Initial Results",
+    "url": "https://doi.org/10.1007/978-3-540-45058-0_22",
+    "year": 2002,
+    "doc_type": "paper"
+  },
+  "convergenceratesofthevotinggibbsclassifierwithapplicationtobayesianfeatureselection": {
+    "title": "Convergence rates of the Voting Gibbs classifier, with application to Bayesian feature selection",
+    "url": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+    "year": 2001,
+    "doc_type": "paper"
+  },
+  "linkanalysiseigenvectorsandstability": {
+    "title": "Link Analysis, Eigenvectors and Stability",
+    "url": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+    "year": 2001,
+    "doc_type": "paper"
+  },
+  "ondiscriminativevsgenerativeclassifiersacomparisonoflogisticregressionandnaivebayes": {
+    "title": "On Discriminative vs. Generative Classifiers: A comparison of logistic regression and naive Bayes",
+    "url": "https://proceedings.neurips.cc/paper/2001/hash/7b7a53e239400a13bd6be6c91c4f6c4e-Abstract.html",
+    "year": 2001,
+    "doc_type": "paper"
+  },
+  "onspectralclusteringanalysisandanalgorithm": {
+    "title": "On Spectral Clustering: Analysis and an algorithm",
+    "url": "https://proceedings.neurips.cc/paper/2001/hash/801272ee79cfde7fa5960571fee36b9b-Abstract.html",
+    "year": 2001,
+    "doc_type": "paper"
+  },
+  "stablealgorithmsforlinkanalysis": {
+    "title": "Stable Algorithms for Link Analysis",
+    "url": "https://doi.org/10.1145/383952.384003",
+    "year": 2001,
+    "doc_type": "paper"
+  },
+  "dataintensivequestionanswering": {
+    "title": "Data-Intensive Question Answering",
+    "url": "http://trec.nist.gov/pubs/trec10/papers/Trec2001Notebook.AskMSRFinal.pdf",
+    "year": 2001,
+    "doc_type": "paper"
+  },
+  "algorithmsforinversereinforcementlearning": {
+    "title": "Algorithms for Inverse Reinforcement Learning",
+    "url": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+    "year": 2000,
+    "doc_type": "paper"
+  },
+  "policyinvarianceunderrewardtransformationstheoryandapplicationtorewardshaping": {
+    "title": "Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping",
+    "url": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+    "year": 1999,
+    "doc_type": "paper"
+  },
+  "approximateinferencealgorithmsfortwolayerbayesiannetworks": {
+    "title": "Approximate Inference A lgorithms for Two-Layer Bayesian Networks",
+    "url": "http://papers.nips.cc/paper/1640-approximate-inference-a-lgorithms-for-two-layer-bayesian-networks",
+    "year": 1999,
+    "doc_type": "paper"
+  },
+  "approximateplanninginlargepomdpsviareusabletrajectories": {
+    "title": "Approximate Planning in Large POMDPs via Reusable Trajectories",
+    "url": "http://papers.nips.cc/paper/1664-approximate-planning-in-large-pomdps-via-reusable-trajectories",
+    "year": 1999,
+    "doc_type": "paper"
+  },
+  "policysearchviadensityestimation": {
+    "title": "Policy Search via Density Estimation",
+    "url": "http://papers.nips.cc/paper/1748-policy-search-via-density-estimation",
+    "year": 1999,
+    "doc_type": "paper"
+  },
+  "applyingonlinesearchtechniquestocontinuousstatereinforcementlearning": {
+    "title": "Applying Online Search Techniques to Continuous-State Reinforcement Learning",
+    "url": "http://www.aaai.org/Library/AAAI/1998/aaai98-107.php",
+    "year": 1998,
+    "doc_type": "paper"
+  },
+  "improvingtextclassificationbyshrinkageinahierarchyofclasses": {
+    "title": "Improving Text Classification by Shrinkage in a Hierarchy of Classes",
+    "url": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+    "year": 1998,
+    "doc_type": "paper"
+  },
+  "onfeatureselectionlearningwithexponentiallymanyirrelevantfeaturesastrainingexamples": {
+    "title": "On Feature Selection: Learning with Exponentially Many Irrelevant Features as Training Examples",
+    "url": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+    "year": 1998,
+    "doc_type": "paper"
+  },
+  "anexperimentalandtheoreticalcomparisonofmodelselectionmethods": {
+    "title": "An Experimental and Theoretical Comparison of Model Selection Methods",
+    "url": "https://doi.org/10.1145/225298.225301",
+    "year": 1995,
+    "doc_type": "paper"
+  },
+  "preventingoverfittingofcrossvalidationdata": {
+    "title": "Preventing \"Overfitting\" of Cross-Validation Data",
+    "url": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+    "year": 1997,
+    "doc_type": "paper"
+  }
+}
