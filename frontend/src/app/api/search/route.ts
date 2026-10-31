@@ -3,7 +3,7 @@ import { QdrantClient } from "@qdrant/js-client-rest";
 import manifestData from "@/lib/metadata_manifest.json";
 import { GroundedChunk, SearchResponse } from "@/lib/types";
 
-const manifest: Record<string, { title: string; url: string; year?: number; doc_type?: string }> = manifestData;
+const manifest: Record<string, { title: string; url: string; year?: number | null; doc_type?: string }> = manifestData;
 
 // Initialize Qdrant Client securely with server-only environment variables
 const qdrant = new QdrantClient({
@@ -20,10 +20,11 @@ function resolveDocMetadata(docName: string, fallbackType: string) {
   const baseName = docName.replace(/\.pdf$/i, "").replace(/[^a-zA-Z0-9]/g, "").toLowerCase();
   
   if (manifest[baseName]) {
+    const isLetter = manifest[baseName].doc_type === 'editorial_letter' || manifest[baseName].doc_type === 'letter';
     return {
       title: manifest[baseName].title,
       url: manifest[baseName].url,
-      type: manifest[baseName].doc_type || (fallbackType === 'editorial_letter' ? 'letter' : 'paper'),
+      type: isLetter ? 'letter' : 'paper',
       year: manifest[baseName].year
     };
   }
@@ -35,7 +36,7 @@ function resolveDocMetadata(docName: string, fallbackType: string) {
     .replace(/_/g, " ")
     .trim();
 
-  const isLetter = docName.toLowerCase().includes("batch") || fallbackType === "editorial_letter";
+  const isLetter = docName.toLowerCase().includes("batch") || fallbackType === "editorial_letter" || fallbackType === "letter";
   const url = isLetter 
     ? "https://www.deeplearning.ai/the-batch/"
     : "https://scholar.google.com/citations?user=mG4imMEAAAAJ";
@@ -51,17 +52,28 @@ function resolveDocMetadata(docName: string, fallbackType: string) {
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { vectors, keywords, metadata_filter, limit = 5 } = body;
+    const { vectors, keywords, metadata_filter, limit = 10 } = body;
 
     const hasVectors = Array.isArray(vectors) && vectors.length > 0 && Array.isArray(vectors[0]);
     const searchFilter: any = {};
     const mustConditions: any[] = [];
 
     if (metadata_filter?.doc_type) {
-      const qdrantType = metadata_filter.doc_type === 'paper' ? 'research_paper' : 'editorial_letter';
+      const dt = metadata_filter.doc_type;
+      const qdrantType = (dt === 'paper' || dt === 'research_paper') ? 'research_paper' : 'editorial_letter';
       mustConditions.push({
         key: "doc_type",
         match: { value: qdrantType }
+      });
+    }
+
+    if (Array.isArray(metadata_filter?.year_range) && metadata_filter.year_range.length === 2) {
+      mustConditions.push({
+        key: "year",
+        range: {
+          gte: metadata_filter.year_range[0],
+          lte: metadata_filter.year_range[1]
+        }
       });
     }
 
@@ -130,16 +142,14 @@ export async function POST(req: NextRequest) {
     if (Array.isArray(keywords) && keywords.length > 0) {
       const keywordQuery = keywords.join(" ");
       try {
-        const keywordFilter = { ...searchFilter };
+        const shouldKeywords = keywords.map((kw: string) => ({
+          key: "content",
+          match: { text: kw }
+        }));
         const kwResults = await qdrant.scroll(COLLECTION_NAME, {
           filter: {
-            must: [
-              ...(mustConditions),
-              {
-                key: "content",
-                match: { text: keywordQuery }
-              }
-            ]
+            must: mustConditions.length > 0 ? mustConditions : undefined,
+            should: shouldKeywords
           },
           limit: 30,
           with_payload: true,
@@ -197,25 +207,121 @@ export async function POST(req: NextRequest) {
     // Layer 2 Guardrail: Confidence cutoff check
     const insufficientGrounding = scoredCandidates.length === 0 || maxCosine < CONFIDENCE_CUTOFF;
 
-    // Format top-K grounded chunks with manifest titles and URLs
+    // Format top-K grounded chunks with manifest titles and URLs, and expand to full section
     const topCandidates = scoredCandidates.slice(0, limit);
+
+    // Fetch surrounding section chunks for each unique document in parallel
+    const docNames = Array.from(new Set(topCandidates.map(c => c.payload?.doc_name).filter(Boolean)));
+    const docChunksCache = new Map<string, any[]>();
+
+    await Promise.all(
+      docNames.map(async (docName) => {
+        try {
+          const res = await qdrant.scroll(COLLECTION_NAME, {
+            filter: {
+              must: [{ key: "doc_name", match: { value: docName } }]
+            },
+            limit: 100,
+            with_payload: true
+          });
+          if (res?.points) {
+            const sorted = [...res.points].sort((a: any, b: any) => {
+              const pA = a.payload?.page_number ?? 0;
+              const pB = b.payload?.page_number ?? 0;
+              if (pA !== pB) return pA - pB;
+              const cA = a.payload?.chunk_index ?? 0;
+              const cB = b.payload?.chunk_index ?? 0;
+              return cA - cB;
+            });
+            docChunksCache.set(docName, sorted);
+          }
+        } catch (e) {
+          console.warn(`Failed to scroll section chunks for ${docName}:`, e);
+        }
+      })
+    );
+
     const chunks: GroundedChunk[] = topCandidates.map(c => {
       const docName = c.payload?.doc_name || "Unknown Document";
       const docTypeRaw = c.payload?.doc_type || "research_paper";
       const meta = resolveDocMetadata(docName, docTypeRaw);
+      const originalContent = c.payload?.content || "";
+      const currentHeading = c.payload?.heading;
+      const currentPage = c.payload?.page_number;
+
+      // Section Expansion
+      let expandedContent = originalContent;
+      let isSectionExpanded = false;
+      let displayPage: number | string | undefined = currentPage;
+
+      const allDocPoints = docChunksCache.get(docName) || [];
+      if (allDocPoints.length > 0) {
+        const matchIdx = allDocPoints.findIndex((pt: any) => pt.id === c.id);
+        if (matchIdx !== -1) {
+          // Robust Section Detection: check for section numbering like "7.3" or exact heading
+          const sectionNumMatch = currentHeading ? currentHeading.match(/^(\d+(\.\d+)*)/) : null;
+          const sectionPrefix = sectionNumMatch ? sectionNumMatch[1] : null;
+
+          const isSameSection = (h: string | undefined, pNum: number | undefined) => {
+            if (!h && !currentHeading) {
+              return typeof pNum === 'number' && typeof currentPage === 'number' && Math.abs(pNum - currentPage) <= 1;
+            }
+            if (sectionPrefix && h) {
+              return h.startsWith(sectionPrefix) || (currentHeading && h.toLowerCase().includes(currentHeading.toLowerCase().split(' ')[1] || ''));
+            }
+            if (currentHeading && h) {
+              return h === currentHeading || h.toLowerCase() === currentHeading.toLowerCase();
+            }
+            return false;
+          };
+
+          // Collect all points belonging to this section
+          const sectionPoints = allDocPoints.filter((pt: any) => 
+            isSameSection(pt.payload?.heading, pt.payload?.page_number)
+          );
+
+          let windowPoints: any[] = [];
+          if (sectionPoints.length > 0) {
+            windowPoints = sectionPoints;
+          } else {
+            // Fallback for slide decks: group adjacent slides within ±2 pages
+            const pStart = Math.max(0, matchIdx - 1);
+            const pEnd = Math.min(allDocPoints.length - 1, matchIdx + 1);
+            windowPoints = allDocPoints.slice(pStart, pEnd + 1);
+          }
+
+          if (windowPoints.length > 1) {
+            // Deduplicate and assemble full section text in order
+            expandedContent = windowPoints
+              .map((pt: any) => pt.payload?.content || "")
+              .filter(Boolean)
+              .join("\n\n");
+            isSectionExpanded = true;
+
+            const pages = windowPoints.map((pt: any) => pt.payload?.page_number).filter(Boolean);
+            if (pages.length > 0) {
+              const minP = Math.min(...pages);
+              const maxP = Math.max(...pages);
+              displayPage = minP === maxP ? minP : `${minP}–${maxP}`;
+            }
+          }
+        }
+      }
 
       return {
         id: c.id,
         score: c.rrfScore,
-        content: c.payload?.content || "",
-        heading: c.payload?.heading,
+        content: expandedContent,
+        chunk_snippet: originalContent,
+        heading: currentHeading,
         doc_name: docName,
         title: meta.title,
         source_url: meta.url,
         doc_type: (meta.type === 'letter' ? 'letter' : 'paper'),
-        page_number: c.payload?.page_number,
+        page_number: displayPage,
         chunk_index: c.payload?.chunk_index,
-        table_json: c.payload?.table_json
+        table_json: c.payload?.table_json,
+        is_section_expanded: isSectionExpanded
       };
     });
 
