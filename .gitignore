@@ -9,9 +9,6 @@ node_modules/
 .next/
 **/.next/
 
-# Voice Assets (Part 2)
-frontend/public/voices/
-
 # Large archive files
 data.zip
 *.zip

@@ -147,8 +147,8 @@ export const VoiceModal: React.FC<VoiceModalProps> = ({
         await ctx.resume();
       }
 
-      // Fetch our pre-generated test audio or sample clip
-      const res = await fetch('/voices/andrew_ng_generated_test.wav');
+      // Fetch our reference voice sample clip
+      const res = await fetch('/voices/andrew_ng_fewshot_reference.wav');
       if (res.ok) {
         const arrayBuf = await res.arrayBuffer();
         const audioBuf = await ctx.decodeAudioData(arrayBuf);

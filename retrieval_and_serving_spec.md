@@ -37,11 +37,11 @@ flowchart TD
         L2_GUARD -- "Below Confidence Threshold" --> HONEST_GAP["Honest Knowledge Gap Protocol\n(Admits lack of specific data without guessing)"]
         HONEST_GAP --> UI_OUT
 
-        L2_GUARD -- "Sufficient Grounding" --> EXPAND["Small-to-Big Context Expansion\nFetch chunk_index ± 1 via Qdrant Filter"]
+        L2_GUARD -- "Sufficient Grounding" --> EXPAND["Full-Section Context Expansion\nHierarchical Windowing via doc_name & heading / page range"]
     end
 
     subgraph PERSONA_GEMINI ["4. Context Assembly, Layer 3 Guardrails & Gemini Generation"]
-        EXPAND --> CONTEXT_PACK["2. Retrieved Chunks\n• Multimodal Chunks (Text, Tables, Figures)\n• Verified Source URLs & Titles"]
+        EXPAND --> CONTEXT_PACK["2. Retrieved Full Sections\n• Contiguous Sections (Derivations, Equations, Tables)\n• Verified Source URLs & Titles"]
         REWRITER -->|Clean Current Query| USER_Q["3. Current User Query"]
         
         SHORT_MEM["4. Short-Term Context\n(Current Conversation Turns)"]
@@ -482,16 +482,19 @@ Each vector point in the `research_papers_multimodal` Qdrant collection stores t
   * **Research Papers**: Prioritizes open-access arXiv links (`https://arxiv.org/abs/...`). If published in a closed journal/conference, links to the official DOI resolver (`https://doi.org/...`) or DBLP publication record.
   * **Editorial Letters**: Links directly to the canonical issue on DeepLearning.AI (`https://www.deeplearning.ai/the-batch/...`).
 
-### 6.4 Small-to-Big Context Window Expansion (`chunk_index` & `total_chunks`)
-* **Purpose**: Solves the "fragmented context" problem in RAG without storing bloated chunk sizes.
-* **Architectural Decision (Zero Re-Vectorization Guarantee)**:
+### 6.4 Full-Section Context Window Expansion (Hierarchical Section-Level Feeding)
+* **Purpose**: Solves the "fragmented context" problem in RAG by feeding entire coherent document sections (complete derivations, full multi-slide submodules, pseudocode, and mathematical definitions) to the LLM rather than isolated 300-word snippets.
+* **Architectural Decision (Fine-Grained Search + Cohesive Section Synthesis)**:
   > [!IMPORTANT]
-  > **Query-Time Window Expansion vs. Index-Time Overlap**:
-  > To preserve the existing 8,420 vectors on Qdrant Cloud without re-embedding, index-time chunk overlap is replaced by **Query-Time Context Window Expansion**:
-  > When a chunk matches the user query (e.g., `chunk_index = 4`), the retrieval engine automatically pulls adjacent chunks (`chunk_index = 3` and `chunk_index = 5`) via Qdrant's sub-10ms metadata filter. The LLM receives the full unified surrounding window for response synthesis without any re-vectorization overhead.
-* **Navigation Pattern (Small-to-Big Retrieval & LLM Context Assembly)**:
-  * When a chunk matches the query, the retrieval engine queries Qdrant using a metadata filter for `doc_name == active_doc_name` and `chunk_index IN [current_index - 1, current_index + 1]`.
-  * The neighboring chunks are stitched before and after the matched chunk, creating an expanded coherent narrative window for Gemini response generation in $<10$ms without re-indexing.
+  > **High-Precision Search with High-Context Generation**:
+  > 1. **Index & Vector Search**: Search operates strictly on small, high-precision vector chunks (300–500 tokens). This guarantees maximum cosine alignment between user keywords/equations and specific formulas (e.g., Adam's bias correction or backpropagation Jacobians).
+  > 2. **Query-Time Section Expansion**: When top candidate chunks are retrieved, the server-side proxy (`/api/search`) identifies their `doc_name` and queries Qdrant for contiguous surrounding chunks sharing the same `heading` or neighboring pages (`page_number ± 1`).
+  > 3. **Contiguous Stitching**: Chunks within the same section are stitched in chronological sequence (`\n\n`), assembling the complete narrative flow into `chunk.content`.
+  > 4. **Display Metadata**: `chunk.chunk_snippet` retains the original focused match for audit logs, while `chunk.page_number` updates to reflect the entire section span (e.g., `Page 17–20`).
+* **Navigation Pattern (Parent-Document Section Assembly)**:
+  * When a chunk matches the query, the retrieval engine queries Qdrant using a metadata filter for `doc_name == active_doc_name`.
+  * It scans contiguous preceding and succeeding chunks that share the active `heading` or adjacent page numbers.
+  * Neighboring passages are concatenated in chronological reading order, delivering complete, unbroken mathematical derivations and conceptual explanations to Gemini/Groq in $<15$ms without any re-indexing overhead.
 
 ### 6.5 Interactive Table Matrix (`table_json`)
 * **Purpose**: Markdown tables are optimal for LLM prompt context, but cannot be sorted, filtered, or downloaded by browser users.

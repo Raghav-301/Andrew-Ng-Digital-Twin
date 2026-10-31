@@ -11,3 +11,5 @@ qwen-vl-utils>=0.0.8
 pillow>=10.2.0
 pypdf>=4.0.0
 fonttools>=4.40.0
+pocket-tts>=4.0.0
+soundfile>=0.12.0

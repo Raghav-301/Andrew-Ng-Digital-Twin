@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { ChatView } from '@/components/ChatView';
 import { VoiceModal } from '@/components/VoiceModal';
-import { ChatMessage, GroundedChunk, SearchResponse } from '@/lib/types';
+import { ChatMessage, GroundedChunk, SearchResponse, RewriteResponse } from '@/lib/types';
 import { embedQuery } from '@/lib/embedder';
 
 export default function Home() {
@@ -30,25 +30,89 @@ export default function Home() {
     setStreamingCitations([]);
 
     try {
-      // 2. Client-side In-Browser BGE Neural Embedding (Pathway B: Transformers.js / WebAssembly)
-      const queryVector = await embedQuery(userText);
+      // 2. Call LLM Joint Query Rewriting & Multi-Query Expansion (§ 2.2)
+      const historyPayload = messages.slice(-4).map((m) => ({
+        role: m.role,
+        content: m.content,
+      }));
 
-      // Extract basic keywords for lexical Route B
-      const keywords = userText
-        .replace(/[^a-zA-Z0-9\s]/g, '')
-        .split(/\s+/)
-        .filter((w) => w.length > 3)
-        .slice(0, 6);
+      let rewriteData: RewriteResponse;
+      try {
+        const rewriteRes = await fetch('/api/rewrite', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            query: userText,
+            history: historyPayload,
+          }),
+        });
 
-      // 3. Query Secure Vercel Search Proxy (/api/search)
+        if (rewriteRes.ok) {
+          rewriteData = await rewriteRes.json();
+        } else {
+          throw new Error('Rewrite request non-ok');
+        }
+      } catch (err) {
+        console.warn('Query rewriter fallback:', err);
+        const fallbackWords = userText
+          .replace(/[^a-zA-Z0-9\s]/g, '')
+          .split(/\s+/)
+          .filter((w) => w.length > 3)
+          .slice(0, 6);
+        rewriteData = {
+          canonical_query: userText,
+          expanded_queries: [userText],
+          keywords: fallbackWords,
+          metadata_filter: {},
+          is_on_topic: true,
+          intent: 'general',
+        };
+      }
+
+      // Layer 1 Input Guardrail (§ 3.1): Reject off-topic / malicious prompt injections immediately
+      if (!rewriteData.is_on_topic) {
+        const offTopicText = "As Andrew Ng's AI Twin, I focus specifically on machine learning, deep learning, AI systems architecture, career advice, and AI policy. I'm unable to assist with topics outside this scope. What technical or AI concept would you like to explore?";
+        setMessages((prev) => [
+          ...prev,
+          {
+            id: `assistant-${Date.now()}`,
+            role: 'assistant',
+            content: offTopicText,
+            citations: [],
+            isVoiceMode: isVoice,
+            timestamp: Date.now(),
+          },
+        ]);
+        setIsGenerating(false);
+        return;
+      }
+
+      // 3. Multi-Query In-Browser BGE Neural Embedding (Transformers.js / WebAssembly)
+      const queriesToEmbed = (rewriteData.expanded_queries && rewriteData.expanded_queries.length > 0)
+        ? rewriteData.expanded_queries.slice(0, 3)
+        : [rewriteData.canonical_query || userText];
+
+      const embeddedVectors = await Promise.all(
+        queriesToEmbed.map(async (q) => {
+          try {
+            return await embedQuery(q);
+          } catch {
+            return null;
+          }
+        })
+      );
+      const validVectors = embeddedVectors.filter((v): v is number[] => Array.isArray(v) && v.length > 0);
+
+      // 4. Query Secure Vercel Search Proxy (/api/search) with Multi-Query Vectors, BM25 Keywords, and Metadata Filters
       const searchRes = await fetch('/api/search', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          query: userText,
-          vectors: queryVector ? [queryVector] : [],
-          keywords: keywords,
-          limit: 5,
+          query: rewriteData.canonical_query || userText,
+          vectors: validVectors,
+          keywords: rewriteData.keywords || [],
+          metadata_filter: rewriteData.metadata_filter,
+          limit: 10,
         }),
       });
 
@@ -60,7 +124,7 @@ export default function Home() {
       const chunks = searchData.chunks || [];
       setStreamingCitations(chunks);
 
-      // 4. Layer 2 Guardrail: Check Confidence Cutoff (0.50 threshold)
+      // 5. Layer 2 Guardrail: Check Confidence Cutoff (0.50 threshold)
       if (searchData.insufficient_grounding || chunks.length === 0) {
         const honestGapText = `Based on my published research papers and editorial letters in The Batch, I haven't written about or documented that specific topic in detail.\n\nRather than speculate, I want to be transparent about what my published work covers. However, if you'd like to explore the foundational machine learning concepts behind it, I'd be happy to share my intuition on that!`;
         
@@ -79,17 +143,12 @@ export default function Home() {
         return;
       }
 
-      // 5. Call Streaming Gemini API with Grounded Context Envelope
-      const historyPayload = messages.slice(-4).map((m) => ({
-        role: m.role,
-        content: m.content,
-      }));
-
+      // 6. Call Streaming Gemini API with Grounded Context Envelope
       const chatRes = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          query: userText,
+          query: rewriteData.canonical_query || userText,
           retrievedChunks: chunks,
           history: historyPayload,
           mode: isVoice ? 'voice' : 'text',
