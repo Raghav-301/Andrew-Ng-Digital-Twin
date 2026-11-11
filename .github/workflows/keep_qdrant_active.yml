@@ -1,0 +1,37 @@
+name: Qdrant Cloud Cluster Keep-Alive
+
+on:
+  schedule:
+    # Runs 2 times a week: Every Monday and Thursday at 09:00 UTC (14:30 IST / 2:30 PM IST)
+    # Distinct schedule from the weekly cluster update (which runs Friday 18:31 UTC / Saturday 00:01 IST)
+    - cron: '0 9 * * 1,4'
+  workflow_dispatch: # Allows manual trigger from the Actions tab anytime
+
+jobs:
+  keepalive:
+    name: Ping Qdrant Cluster
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install qdrant-client python-dotenv
+
+      - name: Query and Discard Sample Records from Qdrant
+        env:
+          QDRANT_URL: ${{ secrets.QDRANT_URL }}
+          QDRANT_API_KEY: ${{ secrets.QDRANT_API_KEY }}
+        run: |
+          python scripts/keep_qdrant_active.py
+
