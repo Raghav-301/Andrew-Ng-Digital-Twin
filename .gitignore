@@ -22,12 +22,16 @@ __pycache__/
 env/
 venv/
 
-# Ignore everything inside data directory
+# Ignore everything inside data directory by default
 data/*
 
-# Whitelist all .txt files inside data (e.g. registries and ledgers)
-!data/*.txt
-!data/**/*.txt
+# Whitelist all reports, ledgers, and metadata manifests in data/reports
+!data/reports/
+!data/reports/**
+
+# Whitelist voice assets
+!data/voices/
+!data/voices/**
 
 # OS & IDE artifacts
 .vscode/
