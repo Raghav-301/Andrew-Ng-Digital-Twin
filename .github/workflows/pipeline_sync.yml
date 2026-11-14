@@ -24,7 +24,7 @@ jobs:
       - name: Install Orchestrator Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 playwright pypdf python-dotenv kaggle qdrant-client
+          pip install requests beautifulsoup4 playwright pypdf python-dotenv kaggle qdrant-client six
           playwright install chromium --with-deps
 
       - name: Configure Kaggle API Token
@@ -40,6 +40,7 @@ jobs:
           QDRANT_URL: ${{ secrets.QDRANT_URL }}
           QDRANT_API_KEY: ${{ secrets.QDRANT_API_KEY }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
           python automatic_database_update/automate_pipeline.py
 
