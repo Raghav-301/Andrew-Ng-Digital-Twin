@@ -3,7 +3,7 @@
   End-to-End Multimodal RAG Automation Pipeline
 ================================================================================
 Orchestrates:
-  1. Ingestion: Downloads academic papers (run_pipeline.py) & editorial letters (ingest_letters.py).
+  1. Ingestion: Downloads academic papers (ingest_research_papers.py) & editorial letters (ingest_letters.py).
   2. Dataset Sync: Pushes/versions the corpus to Kaggle Dataset (raghavsingla301/andrew-ng-corpus).
   3. Remote Compute: Triggers Kaggle Dual-GPU worker (kaggle_worker/worker.py).
   4. Cloud Indexing: Kaggle parses layouts with Docling, extracts figures with Qwen2-VL,
@@ -15,14 +15,17 @@ import os
 import sys
 import time
 import json
+import shutil
 import argparse
 import subprocess
 from pathlib import Path
 
-BASE_DIR = Path(__file__).parent.resolve()
+BASE_DIR = Path(__file__).parent.parent.resolve()
+PIPELINE_DIR = Path(__file__).parent.resolve()
 DATA_DIR = BASE_DIR / "data"
-REGISTRY_FILE = DATA_DIR / "downloaded_files_registry.txt"
-KAGGLE_WORKER_DIR = BASE_DIR / "kaggle_worker"
+REPORTS_DIR = DATA_DIR / "reports"
+REGISTRY_FILE = REPORTS_DIR / "downloaded_files_registry.txt"
+KAGGLE_WORKER_DIR = PIPELINE_DIR / "kaggle_worker"
 DATASET_ID = "raghavsingla301/andrew-ng-corpus"
 KERNEL_ID = "raghavsingla301/multimodal-rag-indexer"
 
@@ -59,19 +62,25 @@ def step_1_download_files(incremental: bool = True):
     log("STEP 1", f"Initial local corpus size: {initial_count} documents.")
 
     # 1. Run DBLP research papers ingestion
-    log("STEP 1", "Running academic papers ingestion (run_pipeline.py)...")
-    res_papers = subprocess.run([sys.executable, "run_pipeline.py"], cwd=str(BASE_DIR))
+    log("STEP 1", "Running academic papers ingestion (ingest_research_papers.py)...")
+    res_papers = subprocess.run([sys.executable, str(PIPELINE_DIR / "ingest_research_papers.py")], cwd=str(BASE_DIR))
     if res_papers.returncode != 0:
-        log("WARNING", "run_pipeline.py exited with a non-zero status code.")
+        log("WARNING", "ingest_research_papers.py exited with a non-zero status code.")
 
     # 2. Run Andrew Ng editorial letters ingestion
     log("STEP 1", "Running editorial letters ingestion (ingest_letters.py)...")
-    letters_cmd = [sys.executable, "ingest_letters.py"]
+    letters_cmd = [sys.executable, str(PIPELINE_DIR / "ingest_letters.py")]
     if incremental:
         letters_cmd.append("--incremental")
     res_letters = subprocess.run(letters_cmd, cwd=str(BASE_DIR))
     if res_letters.returncode != 0:
         log("WARNING", "ingest_letters.py exited with a non-zero status code.")
+
+    # 3. Synchronize metadata manifest links for citations
+    log("STEP 1", "Synchronizing document citation manifest with verified links...")
+    res_manifest = subprocess.run([sys.executable, str(PIPELINE_DIR / "build_metadata_manifest.py")], cwd=str(BASE_DIR))
+    if res_manifest.returncode != 0:
+        log("WARNING", "build_metadata_manifest.py exited with a non-zero status code.")
 
     final_count = count_registered_files()
     new_docs = final_count - initial_count
@@ -89,36 +98,45 @@ def step_2_sync_kaggle_dataset(force_sync: bool = False):
     """Pushes or updates the corpus to the Kaggle Dataset."""
     log("STEP 2", f"Checking Kaggle Dataset '{DATASET_ID}'...")
 
-    dataset_metadata = DATA_DIR / "dataset-metadata.json"
-    if not dataset_metadata.exists():
-        log("STEP 2", "Creating data/dataset-metadata.json...")
-        with open(dataset_metadata, "w", encoding="utf-8") as f:
+    reports_metadata = REPORTS_DIR / "dataset-metadata.json"
+    root_metadata = DATA_DIR / "dataset-metadata.json"
+
+    if not reports_metadata.exists():
+        log("STEP 2", "Creating data/reports/dataset-metadata.json...")
+        with open(reports_metadata, "w", encoding="utf-8") as f:
             json.dump({
                 "title": "Andrew Ng Multimodal Corpus",
                 "id": DATASET_ID,
                 "licenses": [{"name": "CC0-1.0"}]
             }, f, indent=2)
 
-    exists = check_dataset_exists(DATASET_ID)
-    if not exists:
-        log("STEP 2", f"Dataset '{DATASET_ID}' does not exist on Kaggle. Creating initial dataset (compressed zip)...")
-        res = subprocess.run(["kaggle", "datasets", "create", "-p", "data", "-r", "zip"], cwd=str(BASE_DIR))
-        if res.returncode != 0:
-            log("ERROR", "Failed to create Kaggle dataset.")
-            return False
-        log("STEP 2", "Initial Kaggle dataset created successfully.")
-    else:
-        log("STEP 2", f"Dataset '{DATASET_ID}' exists. Pushing new version (compressed zip)...")
-        res = subprocess.run(
-            ["kaggle", "datasets", "version", "-p", "data", "-m", "Auto-sync updated documents", "-r", "zip"],
-            cwd=str(BASE_DIR)
-        )
-        if res.returncode != 0:
-            log("WARNING", "Kaggle dataset version push reported an issue or no changes detected.")
-        else:
-            log("STEP 2", "Kaggle dataset version updated successfully.")
+    # Kaggle CLI requires dataset-metadata.json in the upload root (-p data)
+    shutil.copyfile(reports_metadata, root_metadata)
 
-    return True
+    try:
+        exists = check_dataset_exists(DATASET_ID)
+        if not exists:
+            log("STEP 2", f"Dataset '{DATASET_ID}' does not exist on Kaggle. Creating initial dataset (compressed zip)...")
+            res = subprocess.run(["kaggle", "datasets", "create", "-p", "data", "-r", "zip"], cwd=str(BASE_DIR))
+            if res.returncode != 0:
+                log("ERROR", "Failed to create Kaggle dataset.")
+                return False
+            log("STEP 2", "Initial Kaggle dataset created successfully.")
+        else:
+            log("STEP 2", f"Dataset '{DATASET_ID}' exists. Pushing new version (compressed zip)...")
+            res = subprocess.run(
+                ["kaggle", "datasets", "version", "-p", "data", "-m", "Auto-sync updated documents", "-r", "zip"],
+                cwd=str(BASE_DIR)
+            )
+            if res.returncode != 0:
+                log("WARNING", "Kaggle dataset version push reported an issue or no changes detected.")
+            else:
+                log("STEP 2", "Kaggle dataset version updated successfully.")
+        return True
+    finally:
+        # Keep data root clean of non-PDF files
+        if root_metadata.exists():
+            root_metadata.unlink()
 
 
 def step_3_trigger_kaggle_worker(wait: bool = True, poll_interval: int = 15):
@@ -165,6 +183,31 @@ def step_3_trigger_kaggle_worker(wait: bool = True, poll_interval: int = 15):
         print("\n" + "=" * 40 + " KAGGLE WORKER LOGS " + "=" * 40)
         print(out_proc.stdout)
         print("=" * 100 + "\n")
+
+    # Step 3.1: Synchronize vectorized_files_registry.txt from Qdrant Cloud
+    try:
+        qdrant_url = os.getenv("QDRANT_URL")
+        qdrant_key = os.getenv("QDRANT_API_KEY")
+        if qdrant_url and qdrant_key:
+            log("STEP 3", "Synchronizing vectorized_files_registry.txt from live Qdrant Cloud...")
+            from qdrant_client import QdrantClient
+            client = QdrantClient(url=qdrant_url, api_key=qdrant_key)
+            indexed_docs = set()
+            next_offset = None
+            while True:
+                records, next_offset = client.scroll("research_papers_multimodal", limit=250, offset=next_offset, with_payload=["doc_name"])
+                for r in records:
+                    if r.payload and "doc_name" in r.payload:
+                        indexed_docs.add(r.payload["doc_name"])
+                if next_offset is None:
+                    break
+            vec_reg_path = REPORTS_DIR / "vectorized_files_registry.txt"
+            with open(vec_reg_path, "w", encoding="utf-8") as f:
+                for doc in sorted(indexed_docs):
+                    f.write(f"{doc}\n")
+            log("STEP 3", f"Registry updated: {len(indexed_docs)} documents verified in {vec_reg_path.name}.")
+    except Exception as e:
+        log("WARNING", f"Could not sync vectorized_files_registry.txt: {e}")
 
     return True
 

@@ -41,10 +41,10 @@ jobs:
           QDRANT_API_KEY: ${{ secrets.QDRANT_API_KEY }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: |
-          python automate_pipeline.py
+          python automatic_database_update/automate_pipeline.py
 
       - name: Commit and Push Updated Registries
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Auto-sync updated document registries [skip ci]"
-          file_pattern: "data/downloaded_files_registry.txt data/vectorized_files_registry.txt data/dataset-metadata.json"
+          commit_message: "Auto-sync updated document registries and citation links [skip ci]"
+          file_pattern: "data/reports/** frontend/src/lib/** AndrewYNg.xml"
