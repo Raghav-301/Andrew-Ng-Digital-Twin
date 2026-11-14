@@ -1,0 +1,722 @@
+{
+  "c1w2": {
+    "title": "Course 1 Week 2: Neural Networks Basics & Logistic Regression",
+    "url": "https://drive.google.com/file/d/1m65s8Qa85bKJoWWDjZDIGfA21q0S59-I/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c1w3": {
+    "title": "Course 1 Week 3: Shallow Neural Networks",
+    "url": "https://drive.google.com/file/d/1nZtyPOCTAJJKy6PxKN6eKUU8x6q3csk6/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c1w4": {
+    "title": "Course 1 Week 4: Deep Neural Networks",
+    "url": "https://drive.google.com/file/d/19miksSROtMq76dposkpzZNSJ7cMdUeau/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c2w1": {
+    "title": "Course 2 Week 1: Practical Aspects of Deep Learning (Initialization, Regularization, Normalization)",
+    "url": "https://drive.google.com/file/d/1qWGfJZWWLq2pGoPrjiia2xJUwdLkgNBe/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c2w2": {
+    "title": "Course 2 Week 2: Optimization Algorithms (Mini-batch, Momentum, RMSprop, Adam)",
+    "url": "https://drive.google.com/file/d/1xco9VsJNKg0DwZ_BKu8m3m9m57v3APii/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c2w3": {
+    "title": "Course 2 Week 3: Hyperparameter Tuning, Batch Normalization, Multi-Class Softmax",
+    "url": "https://drive.google.com/file/d/1R79mJTq4w3Sxw6IYPqfd9OrdXZ5dOY0r/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c3w1": {
+    "title": "Course 3 Week 1: Structuring Machine Learning Projects (Orthogonalization, Goal Setting, Metrics)",
+    "url": "https://drive.google.com/file/d/184fms7RGkEH0SUt7ZAAHMlEVpFzf1s6B/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c3w2": {
+    "title": "Course 3 Week 2: ML Strategy (Error Analysis, Mismatched Distributions, Transfer Learning)",
+    "url": "https://drive.google.com/file/d/10n51cGkdHizwyiytr-7XJyQb5bFf9Ql2/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c4w1": {
+    "title": "Course 4 Week 1: Foundations of Convolutional Neural Networks",
+    "url": "https://drive.google.com/file/d/1HJTtmw9wSkWOAyquGaEG2Dxnv90UPyaT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c4w2": {
+    "title": "Course 4 Week 2: Deep Convolutional Models (ResNet, Inception, MobileNet)",
+    "url": "https://drive.google.com/file/d/1qBJ3VrNEngLXxUtwlbGWJGwmBr-YF0rq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c4w3": {
+    "title": "Course 4 Week 3: Object Detection (YOLO, Anchor Boxes, Non-Max Suppression)",
+    "url": "https://drive.google.com/file/d/1YL5RKSmUsMgey-rmtUSuZWx28OpMvq1w/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c4w4": {
+    "title": "Course 4 Week 4: Special Applications (Face Recognition, Neural Style Transfer)",
+    "url": "https://drive.google.com/file/d/1eebBPiaF0-mY-Z9PWdaWwrez8XIdjVPg/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c5w1": {
+    "title": "Course 5 Week 1: Recurrent Neural Networks (RNN, GRU, LSTM)",
+    "url": "https://drive.google.com/file/d/1azNsYd9RW3908zJXKUlfGjEPR_6U_jur/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c5w2": {
+    "title": "Course 5 Week 2: Natural Language Processing & Word Embeddings",
+    "url": "https://drive.google.com/file/d/14ev3ZOAfO79EkV0G-Xz9peGvQd5OHvDk/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c5w3": {
+    "title": "Course 5 Week 3: Sequence Models & Attention Mechanism",
+    "url": "https://drive.google.com/file/d/1Pms-qHgF5q2oUc0E2CmL8_tKY6xJSKgJ/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c5w4": {
+    "title": "Course 5 Week 4: Transformer Networks & Self-Attention Mechanism",
+    "url": "https://drive.google.com/file/d/17Dkxv76LoDvPBdmfaX_NyvDwdwMRRHjl/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1buildsystemquickly": {
+    "title": "Build System Quickly",
+    "url": "https://drive.google.com/file/d/1YrQwAH1CuXMSrhnuz3MdSzu2pwiCZOsq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1 - Build_System_Quickly.pdf": {
+    "title": "Build System Quickly",
+    "url": "https://drive.google.com/file/d/1YrQwAH1CuXMSrhnuz3MdSzu2pwiCZOsq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1 - Build_System_Quickly": {
+    "title": "Build System Quickly",
+    "url": "https://drive.google.com/file/d/1YrQwAH1CuXMSrhnuz3MdSzu2pwiCZOsq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1orthogonalization": {
+    "title": "Orthogonalization",
+    "url": "https://drive.google.com/file/d/1K4UPfd6www5m4wAe_SdH0je-ZnbTeakq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1 - Orthogonalization.pdf": {
+    "title": "Orthogonalization",
+    "url": "https://drive.google.com/file/d/1K4UPfd6www5m4wAe_SdH0je-ZnbTeakq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1 - Orthogonalization": {
+    "title": "Orthogonalization",
+    "url": "https://drive.google.com/file/d/1K4UPfd6www5m4wAe_SdH0je-ZnbTeakq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1standardnotationsfordeeplearning": {
+    "title": "Standard notations for Deep Learning",
+    "url": "https://drive.google.com/file/d/1DPPHzlCm_DrK0iAK5JReUYy1MD0EAxJ7/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1. Standard notations for Deep Learning.pdf": {
+    "title": "Standard notations for Deep Learning",
+    "url": "https://drive.google.com/file/d/1DPPHzlCm_DrK0iAK5JReUYy1MD0EAxJ7/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "1. Standard notations for Deep Learning": {
+    "title": "Standard notations for Deep Learning",
+    "url": "https://drive.google.com/file/d/1DPPHzlCm_DrK0iAK5JReUYy1MD0EAxJ7/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "10surpassinghumanlevelperformance": {
+    "title": "Surpassing human level performance",
+    "url": "https://drive.google.com/file/d/1BUorBCW25oMbZ4Qfcd67_BwTa6btU2SO/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "10 - Surpassing_human_level_performance.pdf": {
+    "title": "Surpassing human level performance",
+    "url": "https://drive.google.com/file/d/1BUorBCW25oMbZ4Qfcd67_BwTa6btU2SO/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "10 - Surpassing_human_level_performance": {
+    "title": "Surpassing human level performance",
+    "url": "https://drive.google.com/file/d/1BUorBCW25oMbZ4Qfcd67_BwTa6btU2SO/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "11improvingyourmodelperformance": {
+    "title": "Improving your model performance",
+    "url": "https://drive.google.com/file/d/1hv1E8UqaZcA1daAwQ5KB0fNI3c37m-nk/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "11 - Improving_your_model_performance.pdf": {
+    "title": "Improving your model performance",
+    "url": "https://drive.google.com/file/d/1hv1E8UqaZcA1daAwQ5KB0fNI3c37m-nk/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "11 - Improving_your_model_performance": {
+    "title": "Improving your model performance",
+    "url": "https://drive.google.com/file/d/1hv1E8UqaZcA1daAwQ5KB0fNI3c37m-nk/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2singlenumberevaluationmetric2": {
+    "title": "Single number evaluation metric 2",
+    "url": "https://drive.google.com/file/d/1NUDli4pcAHsQFFGXJhUd3g0Q2Gbtx1V6/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2 - Single_number_evaluation_metric-2.pdf": {
+    "title": "Single number evaluation metric 2",
+    "url": "https://drive.google.com/file/d/1NUDli4pcAHsQFFGXJhUd3g0Q2Gbtx1V6/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2 - Single_number_evaluation_metric-2": {
+    "title": "Single number evaluation metric 2",
+    "url": "https://drive.google.com/file/d/1NUDli4pcAHsQFFGXJhUd3g0Q2Gbtx1V6/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2trainingandtestingondifferentdistributions": {
+    "title": "Training and testing on different distributions",
+    "url": "https://drive.google.com/file/d/10gCPShfe4xlEvpkg-CPe51Y-Jfm7TfUT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2 - Training_and_testing_on_different_distributions.pdf": {
+    "title": "Training and testing on different distributions",
+    "url": "https://drive.google.com/file/d/10gCPShfe4xlEvpkg-CPe51Y-Jfm7TfUT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2 - Training_and_testing_on_different_distributions": {
+    "title": "Training and testing on different distributions",
+    "url": "https://drive.google.com/file/d/10gCPShfe4xlEvpkg-CPe51Y-Jfm7TfUT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2binaryclassification": {
+    "title": "Binary Classification",
+    "url": "https://drive.google.com/file/d/1JGGOxQczTqn8077or31yto2KiSd9J1Kz/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2. Binary_Classification.pdf": {
+    "title": "Binary Classification",
+    "url": "https://drive.google.com/file/d/1JGGOxQczTqn8077or31yto2KiSd9J1Kz/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "2. Binary_Classification": {
+    "title": "Binary Classification",
+    "url": "https://drive.google.com/file/d/1JGGOxQczTqn8077or31yto2KiSd9J1Kz/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3biasandvariancewithmismatcheddatadistributions": {
+    "title": "Bias and variance with mismatched data distributions",
+    "url": "https://drive.google.com/file/d/1RLkO1GZEu2Ao-EaraoY2ba0RMX7rlCUF/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3 - Bias_and_variance_with_mismatched_data_distributions.pdf": {
+    "title": "Bias and variance with mismatched data distributions",
+    "url": "https://drive.google.com/file/d/1RLkO1GZEu2Ao-EaraoY2ba0RMX7rlCUF/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3 - Bias_and_variance_with_mismatched_data_distributions": {
+    "title": "Bias and variance with mismatched data distributions",
+    "url": "https://drive.google.com/file/d/1RLkO1GZEu2Ao-EaraoY2ba0RMX7rlCUF/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3satisficingandoptimizingmetric": {
+    "title": "Satisficing and optimizing metric",
+    "url": "https://drive.google.com/file/d/1h9XcRqnhzuEVekNx1TGOQQv2QMBCuxut/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3 - Satisficing_and_optimizing_metric.pdf": {
+    "title": "Satisficing and optimizing metric",
+    "url": "https://drive.google.com/file/d/1h9XcRqnhzuEVekNx1TGOQQv2QMBCuxut/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3 - Satisficing_and_optimizing_metric": {
+    "title": "Satisficing and optimizing metric",
+    "url": "https://drive.google.com/file/d/1h9XcRqnhzuEVekNx1TGOQQv2QMBCuxut/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3logisticregression": {
+    "title": "Logistic Regression",
+    "url": "https://drive.google.com/file/d/1WXJMDYZsk__6mVdgjhxZB2-Ed5mXlq9u/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3. Logistic_Regression.pdf": {
+    "title": "Logistic Regression",
+    "url": "https://drive.google.com/file/d/1WXJMDYZsk__6mVdgjhxZB2-Ed5mXlq9u/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "3. Logistic_Regression": {
+    "title": "Logistic Regression",
+    "url": "https://drive.google.com/file/d/1WXJMDYZsk__6mVdgjhxZB2-Ed5mXlq9u/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4adressingdatamismatch": {
+    "title": "Adressing data mismatch",
+    "url": "https://drive.google.com/file/d/1sX0K4lcoPb5bLH9UmazeMOpKlcVVjo1c/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4 - Adressing_data_mismatch.pdf": {
+    "title": "Adressing data mismatch",
+    "url": "https://drive.google.com/file/d/1sX0K4lcoPb5bLH9UmazeMOpKlcVVjo1c/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4 - Adressing_data_mismatch": {
+    "title": "Adressing data mismatch",
+    "url": "https://drive.google.com/file/d/1sX0K4lcoPb5bLH9UmazeMOpKlcVVjo1c/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4trainingdevelopmentandtestdistributions": {
+    "title": "Training development and test distributions",
+    "url": "https://drive.google.com/file/d/1r2ykiyYQipdZZqEVrhqQRLp3qRpVx-tT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4 - Training_development_and_test_distributions.pdf": {
+    "title": "Training development and test distributions",
+    "url": "https://drive.google.com/file/d/1r2ykiyYQipdZZqEVrhqQRLp3qRpVx-tT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4 - Training_development_and_test_distributions": {
+    "title": "Training development and test distributions",
+    "url": "https://drive.google.com/file/d/1r2ykiyYQipdZZqEVrhqQRLp3qRpVx-tT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4logisticregressioncostfunction": {
+    "title": "Logistic Regression Cost Function",
+    "url": "https://drive.google.com/file/d/16Na_anNK-70rVebgcmXuxXQ1snVN97Jv/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4. Logistic_Regression_Cost_Function.pdf": {
+    "title": "Logistic Regression Cost Function",
+    "url": "https://drive.google.com/file/d/16Na_anNK-70rVebgcmXuxXQ1snVN97Jv/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "4. Logistic_Regression_Cost_Function": {
+    "title": "Logistic Regression Cost Function",
+    "url": "https://drive.google.com/file/d/16Na_anNK-70rVebgcmXuxXQ1snVN97Jv/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "5sizeofthedevelopmentandtestsets": {
+    "title": "Size of the development and test sets",
+    "url": "https://drive.google.com/file/d/1zPzwYadGfoLAuCup9JQmzF26oKiN_aDc/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "5 - Size_of_the_development_and_test_sets.pdf": {
+    "title": "Size of the development and test sets",
+    "url": "https://drive.google.com/file/d/1zPzwYadGfoLAuCup9JQmzF26oKiN_aDc/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "5 - Size_of_the_development_and_test_sets": {
+    "title": "Size of the development and test sets",
+    "url": "https://drive.google.com/file/d/1zPzwYadGfoLAuCup9JQmzF26oKiN_aDc/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "5transferlearning": {
+    "title": "Transfer Learning",
+    "url": "https://drive.google.com/file/d/1z2zObiHNaRkjmr07GlXRAHwlHxTQ1tB4/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "5 - Transfer_Learning.pdf": {
+    "title": "Transfer Learning",
+    "url": "https://drive.google.com/file/d/1z2zObiHNaRkjmr07GlXRAHwlHxTQ1tB4/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "5 - Transfer_Learning": {
+    "title": "Transfer Learning",
+    "url": "https://drive.google.com/file/d/1z2zObiHNaRkjmr07GlXRAHwlHxTQ1tB4/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "6multitasklearning": {
+    "title": "Multi Task Learning",
+    "url": "https://drive.google.com/file/d/1JowEi8Nk9ZUBOD7AJAt6hLjT7obh0gqT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "6 - Multi_Task_Learning.pdf": {
+    "title": "Multi Task Learning",
+    "url": "https://drive.google.com/file/d/1JowEi8Nk9ZUBOD7AJAt6hLjT7obh0gqT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "6 - Multi_Task_Learning": {
+    "title": "Multi Task Learning",
+    "url": "https://drive.google.com/file/d/1JowEi8Nk9ZUBOD7AJAt6hLjT7obh0gqT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "6whentochangedevelpmenttestsetsandmetrics": {
+    "title": "When to change develpment test sets and metrics",
+    "url": "https://drive.google.com/file/d/17EIQML5sDyWNvM5rL73IRhUuncgvrHDp/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "6 - When_to_change_develpment_test_sets_and_metrics.pdf": {
+    "title": "When to change develpment test sets and metrics",
+    "url": "https://drive.google.com/file/d/17EIQML5sDyWNvM5rL73IRhUuncgvrHDp/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "6 - When_to_change_develpment_test_sets_and_metrics": {
+    "title": "When to change develpment test sets and metrics",
+    "url": "https://drive.google.com/file/d/17EIQML5sDyWNvM5rL73IRhUuncgvrHDp/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "7whatisendtoenddeeplearning": {
+    "title": "What is end to end deep learning",
+    "url": "https://drive.google.com/file/d/1NJ69j65-vxEuvMUWW3vdZ5b1imWRfn8h/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "7 - What_is_end_to_end_deep_learning.pdf": {
+    "title": "What is end to end deep learning",
+    "url": "https://drive.google.com/file/d/1NJ69j65-vxEuvMUWW3vdZ5b1imWRfn8h/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "7 - What_is_end_to_end_deep_learning": {
+    "title": "What is end to end deep learning",
+    "url": "https://drive.google.com/file/d/1NJ69j65-vxEuvMUWW3vdZ5b1imWRfn8h/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "7whyhumanlevelperformance": {
+    "title": "Why human level performance",
+    "url": "https://drive.google.com/file/d/1yiZXVd6WmCARDYwrbOkBzpBIm77yqlOV/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "7 - Why_human_level_performance.pdf": {
+    "title": "Why human level performance",
+    "url": "https://drive.google.com/file/d/1yiZXVd6WmCARDYwrbOkBzpBIm77yqlOV/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "7 - Why_human_level_performance": {
+    "title": "Why human level performance",
+    "url": "https://drive.google.com/file/d/1yiZXVd6WmCARDYwrbOkBzpBIm77yqlOV/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "8avoidablebias": {
+    "title": "Avoidable bias",
+    "url": "https://drive.google.com/file/d/1by7-f-ISwMhsZHjH5MXTO4Ls2tVy1gg8/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "8 - Avoidable_bias.pdf": {
+    "title": "Avoidable bias",
+    "url": "https://drive.google.com/file/d/1by7-f-ISwMhsZHjH5MXTO4Ls2tVy1gg8/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "8 - Avoidable_bias": {
+    "title": "Avoidable bias",
+    "url": "https://drive.google.com/file/d/1by7-f-ISwMhsZHjH5MXTO4Ls2tVy1gg8/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "8whethertouseendtoenddeeplearning": {
+    "title": "Whether to use end to end deep learning",
+    "url": "https://drive.google.com/file/d/17hgNWyq-BlHmFGeb05OJKSzfJM-SXu3x/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "8 - Whether_to_use_end_to_end_deep_learning.pdf": {
+    "title": "Whether to use end to end deep learning",
+    "url": "https://drive.google.com/file/d/17hgNWyq-BlHmFGeb05OJKSzfJM-SXu3x/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "8 - Whether_to_use_end_to_end_deep_learning": {
+    "title": "Whether to use end to end deep learning",
+    "url": "https://drive.google.com/file/d/17hgNWyq-BlHmFGeb05OJKSzfJM-SXu3x/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "9understandinghumanlevelperformance": {
+    "title": "Understanding human level performance",
+    "url": "https://drive.google.com/file/d/1FLbOfhR2ASSaqpKbjoM7-3QENdCZVnPQ/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "9 - Understanding_human_level_performance.pdf": {
+    "title": "Understanding human level performance",
+    "url": "https://drive.google.com/file/d/1FLbOfhR2ASSaqpKbjoM7-3QENdCZVnPQ/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "9 - Understanding_human_level_performance": {
+    "title": "Understanding human level performance",
+    "url": "https://drive.google.com/file/d/1FLbOfhR2ASSaqpKbjoM7-3QENdCZVnPQ/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "c1w1": {
+    "title": "C1 W1",
+    "url": "https://drive.google.com/file/d/1H0QtCC9cAioXqCeVDD2aU0odGZvlcpK8/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C1_W1.pdf": {
+    "title": "C1 W1",
+    "url": "https://drive.google.com/file/d/1H0QtCC9cAioXqCeVDD2aU0odGZvlcpK8/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C1_W1": {
+    "title": "C1 W1",
+    "url": "https://drive.google.com/file/d/1H0QtCC9cAioXqCeVDD2aU0odGZvlcpK8/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C1_W2.pdf": {
+    "title": "Course 1 Week 2: Neural Networks Basics & Logistic Regression",
+    "url": "https://drive.google.com/file/d/1m65s8Qa85bKJoWWDjZDIGfA21q0S59-I/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C1_W2": {
+    "title": "Course 1 Week 2: Neural Networks Basics & Logistic Regression",
+    "url": "https://drive.google.com/file/d/1m65s8Qa85bKJoWWDjZDIGfA21q0S59-I/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C1_W3.pdf": {
+    "title": "Course 1 Week 3: Shallow Neural Networks",
+    "url": "https://drive.google.com/file/d/1nZtyPOCTAJJKy6PxKN6eKUU8x6q3csk6/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C1_W3": {
+    "title": "Course 1 Week 3: Shallow Neural Networks",
+    "url": "https://drive.google.com/file/d/1nZtyPOCTAJJKy6PxKN6eKUU8x6q3csk6/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C1_W4.pdf": {
+    "title": "Course 1 Week 4: Deep Neural Networks",
+    "url": "https://drive.google.com/file/d/19miksSROtMq76dposkpzZNSJ7cMdUeau/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C1_W4": {
+    "title": "Course 1 Week 4: Deep Neural Networks",
+    "url": "https://drive.google.com/file/d/19miksSROtMq76dposkpzZNSJ7cMdUeau/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C2_W1.pdf": {
+    "title": "Course 2 Week 1: Practical Aspects of Deep Learning (Initialization, Regularization, Normalization)",
+    "url": "https://drive.google.com/file/d/1qWGfJZWWLq2pGoPrjiia2xJUwdLkgNBe/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C2_W1": {
+    "title": "Course 2 Week 1: Practical Aspects of Deep Learning (Initialization, Regularization, Normalization)",
+    "url": "https://drive.google.com/file/d/1qWGfJZWWLq2pGoPrjiia2xJUwdLkgNBe/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C2_W2.pdf": {
+    "title": "Course 2 Week 2: Optimization Algorithms (Mini-batch, Momentum, RMSprop, Adam)",
+    "url": "https://drive.google.com/file/d/1xco9VsJNKg0DwZ_BKu8m3m9m57v3APii/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C2_W2": {
+    "title": "Course 2 Week 2: Optimization Algorithms (Mini-batch, Momentum, RMSprop, Adam)",
+    "url": "https://drive.google.com/file/d/1xco9VsJNKg0DwZ_BKu8m3m9m57v3APii/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C2_W3.pdf": {
+    "title": "Course 2 Week 3: Hyperparameter Tuning, Batch Normalization, Multi-Class Softmax",
+    "url": "https://drive.google.com/file/d/1R79mJTq4w3Sxw6IYPqfd9OrdXZ5dOY0r/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C2_W3": {
+    "title": "Course 2 Week 3: Hyperparameter Tuning, Batch Normalization, Multi-Class Softmax",
+    "url": "https://drive.google.com/file/d/1R79mJTq4w3Sxw6IYPqfd9OrdXZ5dOY0r/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C3_W1.pdf": {
+    "title": "Course 3 Week 1: Structuring Machine Learning Projects (Orthogonalization, Goal Setting, Metrics)",
+    "url": "https://drive.google.com/file/d/184fms7RGkEH0SUt7ZAAHMlEVpFzf1s6B/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C3_W1": {
+    "title": "Course 3 Week 1: Structuring Machine Learning Projects (Orthogonalization, Goal Setting, Metrics)",
+    "url": "https://drive.google.com/file/d/184fms7RGkEH0SUt7ZAAHMlEVpFzf1s6B/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C3_W2.pdf": {
+    "title": "Course 3 Week 2: ML Strategy (Error Analysis, Mismatched Distributions, Transfer Learning)",
+    "url": "https://drive.google.com/file/d/10n51cGkdHizwyiytr-7XJyQb5bFf9Ql2/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C3_W2": {
+    "title": "Course 3 Week 2: ML Strategy (Error Analysis, Mismatched Distributions, Transfer Learning)",
+    "url": "https://drive.google.com/file/d/10n51cGkdHizwyiytr-7XJyQb5bFf9Ql2/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C4_W1.pdf": {
+    "title": "Course 4 Week 1: Foundations of Convolutional Neural Networks",
+    "url": "https://drive.google.com/file/d/1HJTtmw9wSkWOAyquGaEG2Dxnv90UPyaT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C4_W1": {
+    "title": "Course 4 Week 1: Foundations of Convolutional Neural Networks",
+    "url": "https://drive.google.com/file/d/1HJTtmw9wSkWOAyquGaEG2Dxnv90UPyaT/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C4_W2.pdf": {
+    "title": "Course 4 Week 2: Deep Convolutional Models (ResNet, Inception, MobileNet)",
+    "url": "https://drive.google.com/file/d/1qBJ3VrNEngLXxUtwlbGWJGwmBr-YF0rq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C4_W2": {
+    "title": "Course 4 Week 2: Deep Convolutional Models (ResNet, Inception, MobileNet)",
+    "url": "https://drive.google.com/file/d/1qBJ3VrNEngLXxUtwlbGWJGwmBr-YF0rq/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C4_W3.pdf": {
+    "title": "Course 4 Week 3: Object Detection (YOLO, Anchor Boxes, Non-Max Suppression)",
+    "url": "https://drive.google.com/file/d/1YL5RKSmUsMgey-rmtUSuZWx28OpMvq1w/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C4_W3": {
+    "title": "Course 4 Week 3: Object Detection (YOLO, Anchor Boxes, Non-Max Suppression)",
+    "url": "https://drive.google.com/file/d/1YL5RKSmUsMgey-rmtUSuZWx28OpMvq1w/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C4_W4.pdf": {
+    "title": "Course 4 Week 4: Special Applications (Face Recognition, Neural Style Transfer)",
+    "url": "https://drive.google.com/file/d/1eebBPiaF0-mY-Z9PWdaWwrez8XIdjVPg/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C4_W4": {
+    "title": "Course 4 Week 4: Special Applications (Face Recognition, Neural Style Transfer)",
+    "url": "https://drive.google.com/file/d/1eebBPiaF0-mY-Z9PWdaWwrez8XIdjVPg/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C5_W1.pdf": {
+    "title": "Course 5 Week 1: Recurrent Neural Networks (RNN, GRU, LSTM)",
+    "url": "https://drive.google.com/file/d/1azNsYd9RW3908zJXKUlfGjEPR_6U_jur/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C5_W1": {
+    "title": "Course 5 Week 1: Recurrent Neural Networks (RNN, GRU, LSTM)",
+    "url": "https://drive.google.com/file/d/1azNsYd9RW3908zJXKUlfGjEPR_6U_jur/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C5_W2.pdf": {
+    "title": "Course 5 Week 2: Natural Language Processing & Word Embeddings",
+    "url": "https://drive.google.com/file/d/14ev3ZOAfO79EkV0G-Xz9peGvQd5OHvDk/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C5_W2": {
+    "title": "Course 5 Week 2: Natural Language Processing & Word Embeddings",
+    "url": "https://drive.google.com/file/d/14ev3ZOAfO79EkV0G-Xz9peGvQd5OHvDk/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C5_W3.pdf": {
+    "title": "Course 5 Week 3: Sequence Models & Attention Mechanism",
+    "url": "https://drive.google.com/file/d/1Pms-qHgF5q2oUc0E2CmL8_tKY6xJSKgJ/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C5_W3": {
+    "title": "Course 5 Week 3: Sequence Models & Attention Mechanism",
+    "url": "https://drive.google.com/file/d/1Pms-qHgF5q2oUc0E2CmL8_tKY6xJSKgJ/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C5_W4.pdf": {
+    "title": "Course 5 Week 4: Transformer Networks & Self-Attention Mechanism",
+    "url": "https://drive.google.com/file/d/17Dkxv76LoDvPBdmfaX_NyvDwdwMRRHjl/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  },
+  "C5_W4": {
+    "title": "Course 5 Week 4: Transformer Networks & Self-Attention Mechanism",
+    "url": "https://drive.google.com/file/d/17Dkxv76LoDvPBdmfaX_NyvDwdwMRRHjl/view?usp=sharing",
+    "year": 2024,
+    "doc_type": "course_material"
+  }
+}

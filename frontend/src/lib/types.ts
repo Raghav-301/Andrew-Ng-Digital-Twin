@@ -7,6 +7,7 @@ export interface GroundedChunk {
   doc_name: string;
   title: string;
   source_url: string;
+  pdf_url?: string;
   doc_type: 'paper' | 'letter';
   page_number?: number | string;
   chunk_index?: number;
@@ -18,6 +19,7 @@ export interface SearchRequest {
   query: string;
   vectors?: number[][];
   keywords?: string[];
+  expanded_queries?: string[];
   metadata_filter?: {
     doc_type?: 'paper' | 'letter' | 'research_paper' | 'editorial_letter';
     year_range?: [number, number];
@@ -44,6 +46,7 @@ export interface SearchResponse {
   max_score: number;
   insufficient_grounding: boolean;
   total_candidates: number;
+  rewritten_queries?: string[];
 }
 
 export interface ChatMessage {
@@ -51,6 +54,7 @@ export interface ChatMessage {
   role: 'user' | 'assistant';
   content: string;
   citations?: GroundedChunk[];
+  rewritten_queries?: string[];
   isVoiceMode?: boolean;
   timestamp: number;
 }
