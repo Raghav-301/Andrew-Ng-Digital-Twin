@@ -23,19 +23,65 @@ import requests
 from pathlib import Path
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
+from dotenv import load_dotenv
 
-BASE_DIR = Path(__file__).parent
+load_dotenv()
+
+BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
-REGISTRY_FILE = DATA_DIR / "downloaded_files_registry.txt"
+REGISTRY_FILE = DATA_DIR / "reports" / "downloaded_files_registry.txt"
 
 ANDREW_WRITING_URL = "https://www.andrewng.org/writing"
 DEEPLEARNING_BASE_URL = "https://www.deeplearning.ai"
 TAG_LETTERS_URL = f"{DEEPLEARNING_BASE_URL}/the-batch/tag/letters"
 
+FIRECRAWL_API_KEY = os.getenv("FIRECRAWL_API_KEY", "")
+
 HTTP_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
 }
+
+def fetch_page_html(url: str, timeout: int = 15) -> str:
+    """
+    Fetches HTML content with Cloudflare bypass fallback:
+    1. Attempts direct HTTP GET (fast on residential IPs / local environments).
+    2. If blocked by Cloudflare (Status 403) or error occurs, falls back
+       to Firecrawl API using FIRECRAWL_API_KEY to bypass Cloudflare on CI / cloud runners.
+    """
+    try:
+        resp = requests.get(url, headers=HTTP_HEADERS, timeout=timeout)
+        if resp.status_code == 200:
+            return resp.text
+        if resp.status_code == 403:
+            print(f"      [Cloudflare 403 Detected on {url}] Engaging Firecrawl bypass...", flush=True)
+    except Exception as e:
+        print(f"      [Request Notice: {e}] Falling back to Firecrawl...", flush=True)
+
+    api_key = os.getenv("FIRECRAWL_API_KEY", "") or FIRECRAWL_API_KEY
+    if api_key:
+        try:
+            fc_url = "https://api.firecrawl.dev/v1/scrape"
+            headers = {
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json"
+            }
+            payload = {
+                "url": url,
+                "formats": ["html"]
+            }
+            fc_resp = requests.post(fc_url, headers=headers, json=payload, timeout=30)
+            if fc_resp.status_code == 200:
+                data = fc_resp.json()
+                html = data.get("data", {}).get("html", "")
+                if html:
+                    return html
+            else:
+                print(f"      [Warning] Firecrawl returned status {fc_resp.status_code}: {fc_resp.text[:150]}", flush=True)
+        except Exception as err:
+            print(f"      [Warning] Firecrawl scrape failed: {err}", flush=True)
+
+    return ""
 
 import unicodedata
 
@@ -95,9 +141,9 @@ def discover_letters(registry: set, full_scan: bool = False, max_pages: int = 50
     # 1. Inspect andrewng.org/writing for featured letters
     print("[1/2] Scanning https://www.andrewng.org/writing for featured letters...", flush=True)
     try:
-        resp = requests.get(ANDREW_WRITING_URL, headers=HTTP_HEADERS, timeout=15)
-        if resp.status_code == 200:
-            soup = BeautifulSoup(resp.text, "html.parser")
+        html_text = fetch_page_html(ANDREW_WRITING_URL, timeout=15)
+        if html_text:
+            soup = BeautifulSoup(html_text, "html.parser")
             for a in soup.find_all("a", href=True):
                 href = a["href"].strip()
                 if "the-batch" in href or "charonhub" in href:
@@ -136,12 +182,12 @@ def discover_letters(registry: set, full_scan: bool = False, max_pages: int = 50
     while page <= max_pages:
         url = f"{TAG_LETTERS_URL}/" if page == 1 else f"{TAG_LETTERS_URL}/page/{page}/"
         try:
-            resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
-            if resp.status_code != 200:
-                print(f"      Reached end of pagination at page {page} (Status {resp.status_code}).", flush=True)
+            html_text = fetch_page_html(url, timeout=15)
+            if not html_text:
+                print(f"      Reached end of pagination or unable to fetch page {page}.", flush=True)
                 break
 
-            soup = BeautifulSoup(resp.text, "html.parser")
+            soup = BeautifulSoup(html_text, "html.parser")
             articles = soup.find_all("article")
             if not articles:
                 print(f"      No articles found on page {page}. Halting catalog scan.", flush=True)
@@ -203,11 +249,11 @@ def extract_article_content(url: str):
     and clean HTML prose container.
     """
     try:
-        resp = requests.get(url, headers=HTTP_HEADERS, timeout=20)
-        if resp.status_code != 200:
+        html_text = fetch_page_html(url, timeout=20)
+        if not html_text:
             return None
         
-        soup = BeautifulSoup(resp.text, "html.parser")
+        soup = BeautifulSoup(html_text, "html.parser")
         
         # 1. Title
         h1 = soup.find("h1")
@@ -440,6 +486,21 @@ def run_letters_ingestion(limit: int = None, full_scan: bool = True):
                 if dest_file.exists() and dest_file.stat().st_size > 1000:
                     append_to_registry(filename)
                     registry.add(filename)
+                    # Automatically append link to citation manifest
+                    try:
+                        from automatic_database_update.build_metadata_manifest import append_to_manifest
+                        doc_year = int(content["date"][:4]) if content.get("date") and content["date"][:4].isdigit() else None
+                        append_to_manifest(
+                            filename=filename,
+                            title=content.get("title") or title,
+                            url=url,
+                            year=doc_year,
+                            doc_type="editorial_letter",
+                            release_date=content.get("date")
+                        )
+                    except Exception as me:
+                        print(f"        [Notice] Manifest append notice: {me}", flush=True)
+
                     downloaded_count += 1
                     file_size_kb = dest_file.stat().st_size / 1024
                     print(f"        [Success] Saved {filename} ({file_size_kb:.1f} KB)", flush=True)

@@ -36,9 +36,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
-REGISTRY_FILE = DATA_DIR / "downloaded_files_registry.txt"
+REGISTRY_FILE = DATA_DIR / "reports" / "downloaded_files_registry.txt"
 UNREACHABLE_FILE = BASE_DIR / "unreachable_papers.txt"
 XML_CACHE = BASE_DIR / "AndrewYNg.xml"
 SOURCE_URL = "https://dblp.org/pid/n/AndrewYNg.xml"
@@ -274,26 +274,38 @@ def main():
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    # 1. Load Source DBLP XML (from local cache or live DBLP endpoint)
+    # 1. Load Source DBLP XML (fetch live to detect new publications, fallback to cache)
     print("[Phase 1] Loading publication records from DBLP XML...")
-    if XML_CACHE.exists():
+    xml_content = None
+    try:
+        print(f"  Checking live DBLP endpoint: {SOURCE_URL}...")
+        req = urllib.request.Request(SOURCE_URL, headers=HTTP_HEADERS)
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            live_data = resp.read().decode("utf-8")
+            if "<dblp>" in live_data or "<dblpperson" in live_data:
+                xml_content = live_data
+                with open(XML_CACHE, "w", encoding="utf-8") as f:
+                    f.write(xml_content)
+                print(f"  Successfully synced live DBLP XML ({len(xml_content):,} bytes).")
+    except Exception as e:
+        print(f"  Live DBLP fetch notice ({e}); falling back to local cache.")
+
+    if not xml_content and XML_CACHE.exists():
         with open(XML_CACHE, "r", encoding="utf-8") as f:
             xml_content = f.read()
-    else:
-        print(f"  Fetching DBLP XML live from {SOURCE_URL}...")
-        req = urllib.request.Request(SOURCE_URL, headers=HTTP_HEADERS)
-        with urllib.request.urlopen(req) as resp:
-            xml_content = resp.read().decode("utf-8")
-        with open(XML_CACHE, "w", encoding="utf-8") as f:
-            f.write(xml_content)
+
+    if not xml_content:
+        raise RuntimeError("Failed to load DBLP XML records from either live network or local cache.")
 
     root = ET.fromstring(xml_content)
     publications = []
     for r in root.findall("./r/*"):
         title_el = r.find("title")
+        year_el = r.find("year")
         title = "".join(title_el.itertext()).strip().rstrip(".") if title_el is not None else "Untitled"
+        year = int(year_el.text.strip()) if year_el is not None and year_el.text and year_el.text.isdigit() else None
         ee_tags = [ee.text.strip() for ee in r.findall("ee") if ee.text and ee.text.strip()]
-        publications.append({"title": title, "links": ee_tags})
+        publications.append({"title": title, "year": year, "links": ee_tags})
 
     print(f"  Loaded {len(publications)} publication records from DBLP XML.")
 
@@ -421,6 +433,20 @@ def main():
             registered_files.add(filename)
             with open(REGISTRY_FILE, "a", encoding="utf-8") as f:
                 f.write(filename + "\n")
+            # Automatically append link to citation manifest with exact date
+            try:
+                from automatic_database_update.build_metadata_manifest import append_to_manifest, extract_exact_doc_date
+                exact_date = extract_exact_doc_date(target_path, "", "research_paper", pub.get("year"))
+                append_to_manifest(
+                    filename=filename,
+                    title=title,
+                    url=ee_tags[0] if ee_tags else "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+                    year=pub.get("year"),
+                    doc_type="research_paper",
+                    release_date=exact_date
+                )
+            except Exception as me:
+                pass
             print(f"    [SUCCESS] Downloaded: {filename[:55]} ({file_size // 1024} KB) via {source_desc[:40]}")
         else:
             total_failed += 1
