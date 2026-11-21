@@ -1,45 +1,17 @@
 [
   {
-    "doc_name": "HowToBuildAnAgentHarnessInOnePromptBuildAgentHarnessesForAnyLLMUsingTheOpenSourceOpenworkerAgent.pdf",
-    "title": "How to Build an Agent Harness in One Prompt -",
+    "doc_name": "ScalingUpForFutureAIDemandsMoreAgentsDemandMoreCompute.pdf",
+    "title": "Scaling Up for Future AI Demands: More Agents",
     "doc_type": "editorial_letter",
-    "release_date": "2026-11-13",
-    "link": "https://www.deeplearning.ai/the-batch/how-to-build-an-agent-harne"
+    "release_date": "2026-11-21",
+    "link": "https://www.deeplearning.ai/the-batch/scaling-up-for-future-ai-de"
   },
   {
-    "doc_name": "AIJobAnxietiesMeetAIJobOpporunitiesALinkedinPulseStudyShowsAIJobCreationGrowthCareersLinkedinDat.pdf",
-    "title": "AI Job Anxieties Meet AI Job Opporunities - A",
+    "doc_name": "JensenHuangsLegacyAndFutureHowNvidiasFounderSawOpportunitiesOtherPeopleCouldntIWasSaddenedToHear.pdf",
+    "title": "Jensen Huang's Legacy and Future: How Nvidia's",
     "doc_type": "editorial_letter",
-    "release_date": "2026-11-06",
-    "link": "https://www.deeplearning.ai/the-batch/ai-job-anxieties-meet-ai-job"
-  },
-  {
-    "doc_name": "HowToFaceYourAIFearsThisYearIntroductionToASpecialHalloween2026EditionOfTheBatchFollowingOurAnnu.pdf",
-    "title": "How to Face Your AI Fears This Year - Introduction",
-    "doc_type": "editorial_letter",
-    "release_date": "2026-10-30",
-    "link": "https://www.deeplearning.ai/the-batch/how-to-face-your-ai-fears-"
-  },
-  {
-    "doc_name": "JudgementTasksIsWhereHumansHaveTheEdgeDontOvergeneralizeFromProgressInMathAndCodeTheHardestAIPro.pdf",
-    "title": "Judgement Tasks Is Where Humans Have the Edge",
-    "doc_type": "editorial_letter",
-    "release_date": "2026-10-16",
-    "link": "https://www.deeplearning.ai/the-batch/formal-verification-meets-unv"
-  },
-  {
-    "doc_name": "WeShouldBeEncouragedByAisCybersecurityAbilitiesWhyGLM53sHighExploitbenchScoreIsGoodNews.pdf",
-    "title": "We Should Be Encouraged By AI’s Cybersecurity",
-    "doc_type": "editorial_letter",
-    "release_date": "2026-10-02",
-    "link": "https://www.deeplearning.ai/the-batch/we-should-be-encouraged-by-ais-cybe"
-  },
-  {
-    "doc_name": "WhosResponsibleForIrresponsibleAISeparatingOutAIFactsFearsAndFiction.pdf",
-    "title": "Who’s Responsible for Irresponsible AI? -",
-    "doc_type": "editorial_letter",
-    "release_date": "2026-09-18",
-    "link": "https://www.deeplearning.ai/the-batch/whos-responsible-for-irres"
+    "release_date": "2026-11-21",
+    "link": "https://www.deeplearning.ai/the-batch/jensen-huangs-legacy-and-"
   },
   {
     "doc_name": "C5_W4.pdf",
