@@ -1,19 +1,5 @@
 [
   {
-    "doc_name": "TheFourPsALeadershipFrameworkHowToManageAnAINativeEngineeringTeam.pdf",
-    "title": "The Four Ps — A Leadership Framework: How to",
-    "doc_type": "editorial_letter",
-    "release_date": "2026-12-05",
-    "link": "https://www.deeplearning.ai/the-batch/the-four-ps"
-  },
-  {
-    "doc_name": "IntroducingPracticeBuildOurAnswerToTheShortcomingsOfChatbotsForLearningWeJustLaunchedAgentHarnes.pdf",
-    "title": "Introducing Practice Build: Our answer to the",
-    "doc_type": "editorial_letter",
-    "release_date": "2026-12-05",
-    "link": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer"
-  },
-  {
     "doc_name": "C5_W4.pdf",
     "title": "Course 5 Week 4: Transformer Networks & Self-Attention Mechanism",
     "doc_type": "course_material",
